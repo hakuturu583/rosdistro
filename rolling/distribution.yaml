@@ -1,10 +1,12 @@
 %YAML 1.1
 # ROS distribution file
-# see REP 143: http://ros.org/reps/rep-0143.html
+# see REP 143: https://reps.openrobotics.org/rep-0143/
 ---
 release_platforms:
   debian:
   - trixie
+  fedora:
+  - '44'
   rhel:
   - '10'
   ubuntu:
@@ -27,17 +29,6 @@ repositories:
       url: https://github.com/robosoft-ai/SMACC2.git
       version: rolling
     status: developed
-  acado_vendor:
-    release:
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/acado_vendor-release.git
-      version: 1.0.0-7
-    source:
-      type: git
-      url: https://gitlab.com/autowarefoundation/autoware.auto/acado_vendor.git
-      version: main
-    status: maintained
   ackermann_msgs:
     release:
       tags:
@@ -135,32 +126,6 @@ repositories:
       url: https://github.com/ubi-agni/agni_tf_tools.git
       version: ros2
     status: maintained
-  ai_worker:
-    doc:
-      type: git
-      url: https://github.com/ROBOTIS-GIT/ai_worker.git
-      version: main
-    release:
-      packages:
-      - ffw
-      - ffw_bringup
-      - ffw_description
-      - ffw_joint_trajectory_command_broadcaster
-      - ffw_joystick_controller
-      - ffw_moveit_config
-      - ffw_robot_manager
-      - ffw_spring_actuator_controller
-      - ffw_swerve_drive_controller
-      - ffw_teleop
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/ai_worker-release.git
-      version: 1.1.14-2
-    source:
-      type: git
-      url: https://github.com/ROBOTIS-GIT/ai_worker.git
-      version: main
-    status: developed
   ament_acceleration:
     doc:
       type: git
@@ -222,7 +187,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ament_cmake-release.git
-      version: 2.9.2-1
+      version: 2.9.3-1
     source:
       test_pull_requests: true
       type: git
@@ -238,7 +203,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ament_cmake_catch2-release.git
-      version: 1.5.0-2
+      version: 1.7.1-1
     source:
       type: git
       url: https://github.com/open-rmf/ament_cmake_catch2.git
@@ -259,7 +224,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ament_cmake_ros-release.git
-      version: 0.16.0-1
+      version: 0.16.2-1
     source:
       test_pull_requests: true
       type: git
@@ -341,7 +306,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ament_lint-release.git
-      version: 0.21.2-1
+      version: 0.21.4-1
     source:
       test_pull_requests: true
       type: git
@@ -550,7 +515,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/aruco_ros-release.git
-      version: 5.0.5-2
+      version: 5.0.6-1
     source:
       type: git
       url: https://github.com/pal-robotics/aruco_ros.git
@@ -636,7 +601,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/audio_common-release.git
-      version: 0.4.1-1
+      version: 0.4.2-1
     source:
       type: git
       url: https://github.com/ros-drivers/audio_common.git
@@ -659,7 +624,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/autoapms-release.git
-      version: 1.5.1-2
+      version: 1.7.0-1
     source:
       type: git
       url: https://github.com/AutoAPMS/auto-apms.git
@@ -674,7 +639,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/automatika_embodied_agents-release.git
-      version: 0.7.4-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/automatika-robotics/ros-agents.git
@@ -689,7 +654,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/automatika_ros_sugar-release.git
-      version: 0.7.1-1
+      version: 0.8.2-1
     source:
       type: git
       url: https://github.com/automatika-robotics/ros-sugar.git
@@ -755,7 +720,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/autoware_cmake-release.git
-      version: 1.4.0-1
+      version: 1.5.0-1
     source:
       type: git
       url: https://github.com/autowarefoundation/autoware_cmake.git
@@ -886,7 +851,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/aws_sdk_cpp_vendor-release.git
-      version: 0.2.1-3
+      version: 0.2.2-1
     source:
       type: git
       url: https://github.com/wep21/aws_sdk_cpp_vendor.git
@@ -932,6 +897,11 @@ repositories:
       url: https://github.com/wep21/bag2_to_image.git
       version: main
     status: maintained
+  behaviortree_cpp_pluginlib:
+    source:
+      type: git
+      url: https://github.com/polymathrobotics/behaviortree_cpp_pluginlib.git
+      version: main
   behaviortree_cpp_v4:
     doc:
       type: git
@@ -943,7 +913,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/behaviortree_cpp_v4-release.git
-      version: 4.10.0-2
+      version: 4.11.1-1
     source:
       type: git
       url: https://github.com/BehaviorTree/BehaviorTree.CPP.git
@@ -1061,6 +1031,16 @@ repositories:
       url: https://github.com/nobleo/boost_sml_vendor.git
       version: main
     status: maintained
+  camera_aravis2:
+    doc:
+      type: git
+      url: https://github.com/FraunhoferIOSB/camera_aravis2.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/FraunhoferIOSB/camera_aravis2.git
+      version: main
+    status: maintained
   camera_ros:
     doc:
       type: git
@@ -1070,7 +1050,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/camera_ros-release.git
-      version: 0.7.0-1
+      version: 0.8.1-1
     source:
       type: git
       url: https://github.com/christianrauch/camera_ros.git
@@ -1167,7 +1147,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/class_loader-release.git
-      version: 3.0.2-1
+      version: 3.0.3-1
     source:
       test_pull_requests: true
       type: git
@@ -1243,6 +1223,14 @@ repositories:
       type: git
       url: https://github.com/facontidavide/cloudini.git
       version: main
+    release:
+      packages:
+      - cloudini_lib
+      - cloudini_ros
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/cloudini-release.git
+      version: 1.5.0-2
     source:
       type: git
       url: https://github.com/facontidavide/cloudini.git
@@ -1291,7 +1279,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/coin_d4_driver-release.git
-      version: 1.0.1-2
+      version: 1.0.2-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/coin_d4_driver.git
@@ -1349,7 +1337,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/common_interfaces-release.git
-      version: 5.10.2-1
+      version: 5.10.3-1
     source:
       test_pull_requests: true
       type: git
@@ -1418,7 +1406,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/control_msgs-release.git
-      version: 6.10.0-1
+      version: 6.11.0-1
     source:
       type: git
       url: https://github.com/ros-controls/control_msgs.git
@@ -1433,7 +1421,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/control_toolbox-release.git
-      version: 6.4.0-1
+      version: 6.5.0-1
     source:
       type: git
       url: https://github.com/ros-controls/control_toolbox.git
@@ -1481,11 +1469,12 @@ repositories:
       - cras_bag_tools
       - cras_cpp_common
       - cras_lint
+      - cras_py_common
       - cras_topic_tools
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/cras_ros_utils-release.git
-      version: 4.0.2-1
+      version: 4.1.0-1
     source:
       type: git
       url: https://github.com/ctu-vras/ros-utils.git
@@ -1572,25 +1561,6 @@ repositories:
       url: https://github.com/eclipse-cyclonedds/cyclonedds.git
       version: releases/11.0.x
     status: maintained
-  data_tamer:
-    doc:
-      type: git
-      url: https://github.com/PickNikRobotics/data_tamer.git
-      version: main
-    release:
-      packages:
-      - data_tamer_cpp
-      - data_tamer_msgs
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/data_tamer-release.git
-      version: 1.0.3-2
-    source:
-      test_pull_requests: true
-      type: git
-      url: https://github.com/PickNikRobotics/data_tamer.git
-      version: main
-    status: developed
   data_tamer_tools:
     doc:
       type: git
@@ -1606,6 +1576,26 @@ repositories:
       url: https://gitlab.com/jlack/data_tamer_tools.git
       version: main
     status: developed
+  data_tamer_v2:
+    doc:
+      type: git
+      url: https://github.com/facontidavide/data_tamer.git
+      version: main
+    source:
+      test_pull_requests: true
+      type: git
+      url: https://github.com/facontidavide/data_tamer.git
+      version: main
+    status: developed
+  decision-node-ros2:
+    doc:
+      type: git
+      url: https://github.com/Bynn-Intelligence/decision-node-ros2.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/Bynn-Intelligence/decision-node-ros2.git
+      version: main
   demos:
     doc:
       type: git
@@ -1632,11 +1622,10 @@ repositories:
       - quality_of_service_demo_cpp
       - quality_of_service_demo_py
       - topic_monitor
-      - topic_statistics_demo
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/demos-release.git
-      version: 0.38.0-1
+      version: 0.38.1-1
     source:
       test_pull_requests: true
       type: git
@@ -1753,16 +1742,30 @@ repositories:
       url: https://github.com/pradyum/dual_laser_merger.git
       version: rolling
     status: developed
+  dynamic_message_introspection:
+    doc:
+      type: git
+      url: https://github.com/osrf/dynamic_message_introspection.git
+      version: main
+    release:
+      packages:
+      - dynmsg
+      - dynmsg_demo
+      - dynmsg_msgs
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/dynamic_message_introspection-release.git
+      version: 1.1.0-1
+    source:
+      type: git
+      url: https://github.com/osrf/dynamic_message_introspection.git
+      version: main
+    status: developed
   dynamixel_hardware:
     doc:
       type: git
       url: https://github.com/dynamixel-community/dynamixel_hardware.git
       version: rolling
-    release:
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/dynamixel_hardware-release.git
-      version: 0.6.1-1
     source:
       type: git
       url: https://github.com/dynamixel-community/dynamixel_hardware.git
@@ -1799,7 +1802,7 @@ repositories:
     doc:
       type: git
       url: https://github.com/ROBOTIS-GIT/DynamixelSDK.git
-      version: ros2
+      version: main
     release:
       packages:
       - dynamixel_sdk
@@ -1808,11 +1811,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/dynamixel_sdk-release.git
-      version: 4.0.3-2
+      version: 4.1.0-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/DynamixelSDK.git
-      version: ros2
+      version: main
     status: maintained
   dynamixel_workbench:
     doc:
@@ -1866,37 +1869,6 @@ repositories:
       type: git
       url: https://github.com/stonier/ecl_core.git
       version: release/1.2.x
-    release:
-      packages:
-      - ecl_command_line
-      - ecl_concepts
-      - ecl_containers
-      - ecl_converters
-      - ecl_core
-      - ecl_core_apps
-      - ecl_devices
-      - ecl_eigen
-      - ecl_exceptions
-      - ecl_filesystem
-      - ecl_formatters
-      - ecl_geometry
-      - ecl_ipc
-      - ecl_linear_algebra
-      - ecl_manipulators
-      - ecl_math
-      - ecl_mobile_robot
-      - ecl_mpl
-      - ecl_sigslots
-      - ecl_statistics
-      - ecl_streams
-      - ecl_threads
-      - ecl_time
-      - ecl_type_traits
-      - ecl_utilities
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/ecl_core-release.git
-      version: 1.2.1-5
     source:
       test_pull_requests: true
       type: git
@@ -1908,20 +1880,6 @@ repositories:
       type: git
       url: https://github.com/stonier/ecl_lite.git
       version: release/1.2.x
-    release:
-      packages:
-      - ecl_config
-      - ecl_console
-      - ecl_converters_lite
-      - ecl_errors
-      - ecl_io
-      - ecl_lite
-      - ecl_sigslots_lite
-      - ecl_time_lite
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/ecl_lite-release.git
-      version: 1.2.0-5
     source:
       test_pull_requests: true
       type: git
@@ -1933,21 +1891,29 @@ repositories:
       type: git
       url: https://github.com/stonier/ecl_tools.git
       version: release/1.0.x
-    release:
-      packages:
-      - ecl_build
-      - ecl_license
-      - ecl_tools
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/ecl_tools-release.git
-      version: 1.0.3-5
     source:
       test_pull_requests: true
       type: git
       url: https://github.com/stonier/ecl_tools.git
       version: devel
     status: maintained
+  ehukai:
+    doc:
+      type: git
+      url: https://github.com/HonuRobotics/ehukai.git
+      version: main
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/ehukai-release.git
+      version: 0.0.3-1
+    source:
+      test_pull_requests: true
+      type: git
+      url: https://github.com/HonuRobotics/ehukai.git
+      version: main
+    status: developed
+    status_description: Active development
   eigen3_cmake_module:
     doc:
       type: git
@@ -2016,9 +1982,24 @@ repositories:
       type: git
       url: https://github.com/enpose-tech/enpose-ros.git
       version: main
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/enpose-ros-release.git
+      version: 0.2.1-1
     source:
       type: git
       url: https://github.com/enpose-tech/enpose-ros.git
+      version: main
+    status: developed
+  erdi_lrf_driver:
+    doc:
+      type: git
+      url: https://github.com/ErdiTech/erdi_lrf_driver.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/ErdiTech/erdi_lrf_driver.git
       version: main
     status: developed
   event_camera_codecs:
@@ -2075,7 +2056,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/event_camera_renderer-release.git
-      version: 3.0.0-2
+      version: 3.0.1-1
     source:
       type: git
       url: https://github.com/ros-event-camera/event_camera_renderer.git
@@ -2090,7 +2071,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/event_camera_tools-release.git
-      version: 3.1.5-1
+      version: 3.1.6-1
     source:
       type: git
       url: https://github.com/ros-event-camera/event_camera_tools.git
@@ -2120,12 +2101,28 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/example_interfaces-release.git
-      version: 0.15.0-1
+      version: 0.15.1-1
     source:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/example_interfaces.git
       version: rolling
+    status: maintained
+  example_robot_descriptions:
+    doc:
+      type: git
+      url: https://github.com/Gepetto/example-robot-descriptions.git
+      version: devel
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/example-robot-descriptions-release.git
+      version: 7.0.0-2
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/gepetto/example-robot-descriptions.git
+      version: devel
     status: maintained
   examples:
     doc:
@@ -2159,7 +2156,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/examples-release.git
-      version: 0.22.0-1
+      version: 0.22.1-1
     source:
       test_pull_requests: true
       type: git
@@ -2171,7 +2168,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/fastcdr-release.git
-      version: 2.3.6-1
+      version: 2.3.8-1
     source:
       test_commits: false
       test_pull_requests: false
@@ -2188,7 +2185,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/fastdds-release.git
-      version: 3.6.2-1
+      version: 3.6.3-1
     source:
       test_commits: true
       test_pull_requests: false
@@ -2231,7 +2228,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ffmpeg_image_transport-release.git
-      version: 3.0.4-1
+      version: 3.0.5-1
     source:
       type: git
       url: https://github.com/ros-misc-utilities/ffmpeg_image_transport.git
@@ -2318,6 +2315,11 @@ repositories:
       type: git
       url: https://github.com/introlab/find-object.git
       version: rolling-devel
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/find_object_2d-release.git
+      version: 0.7.5-1
     source:
       type: git
       url: https://github.com/introlab/find-object.git
@@ -2480,7 +2482,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/foxglove_bridge-release.git
-      version: 3.5.0-2
+      version: 3.7.0-1
     source:
       type: git
       url: https://github.com/foxglove/foxglove-sdk.git
@@ -2582,19 +2584,21 @@ repositories:
   generate_parameter_library:
     doc:
       type: git
-      url: https://github.com/PickNikRobotics/generate_parameter_library.git
+      url: https://github.com/ros-tooling/generate_parameter_library.git
       version: main
     release:
       packages:
       - generate_parameter_library
       - generate_parameter_library_py
+      - generate_parameter_library_runtime_cpp
+      - generate_parameter_library_runtime_py
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/generate_parameter_library-release.git
-      version: 1.3.0-1
+      version: 1.5.0-2
     source:
       type: git
-      url: https://github.com/PickNikRobotics/generate_parameter_library.git
+      url: https://github.com/ros-tooling/generate_parameter_library.git
       version: main
     status: developed
   geographic_info:
@@ -2656,7 +2660,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/geometry2-release.git
-      version: 0.46.4-1
+      version: 0.46.5-1
     source:
       test_pull_requests: true
       type: git
@@ -2676,7 +2680,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/geometry_tutorials-release.git
-      version: 0.7.0-2
+      version: 0.7.1-1
     source:
       type: git
       url: https://github.com/ros/geometry_tutorials.git
@@ -2691,7 +2695,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/google_benchmark_vendor-release.git
-      version: 0.8.0-1
+      version: 0.8.1-1
     source:
       test_pull_requests: true
       type: git
@@ -2723,10 +2727,11 @@ repositories:
       - gps_tools
       - gps_umd
       - gpsd_client
+      - rqt_gnss_skyview
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gps_umd-release.git
-      version: 3.1.1-1
+      version: 4.1.0-1
     source:
       test_pull_requests: true
       type: git
@@ -2865,7 +2870,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gtsam-release.git
-      version: 4.3.0-4
+      version: 4.3.1-3
     source:
       type: git
       url: https://github.com/borglab/gtsam.git
@@ -2880,7 +2885,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gtsam2mrpt_serial-release.git
-      version: 0.2.0-2
+      version: 0.4.0-1
     source:
       type: git
       url: https://github.com/MRPT/gtsam2mrpt_serial.git
@@ -2895,7 +2900,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_cmake_vendor-release.git
-      version: 0.5.2-1
+      version: 0.5.3-1
     source:
       test_pull_requests: true
       type: git
@@ -2911,7 +2916,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_common_vendor-release.git
-      version: 0.4.3-1
+      version: 0.4.4-1
     source:
       test_pull_requests: true
       type: git
@@ -2943,7 +2948,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_fuel_tools_vendor-release.git
-      version: 0.4.1-1
+      version: 0.4.2-1
     source:
       test_pull_requests: true
       type: git
@@ -2959,7 +2964,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_gui_vendor-release.git
-      version: 0.4.1-1
+      version: 0.4.2-1
     source:
       test_pull_requests: true
       type: git
@@ -2975,7 +2980,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_math_vendor-release.git
-      version: 0.5.2-1
+      version: 0.5.3-1
     source:
       test_pull_requests: true
       type: git
@@ -2991,7 +2996,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_msgs_vendor-release.git
-      version: 0.4.2-1
+      version: 0.4.3-1
     source:
       test_pull_requests: true
       type: git
@@ -3023,7 +3028,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_physics_vendor-release.git
-      version: 0.5.3-1
+      version: 0.5.4-1
     source:
       test_pull_requests: true
       type: git
@@ -3039,7 +3044,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_plugin_vendor-release.git
-      version: 0.4.1-1
+      version: 0.4.2-1
     source:
       test_pull_requests: true
       type: git
@@ -3055,7 +3060,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_rendering_vendor-release.git
-      version: 0.5.2-1
+      version: 0.5.3-1
     source:
       test_pull_requests: true
       type: git
@@ -3074,7 +3079,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ign_ros2_control-release.git
-      version: 4.0.1-1
+      version: 4.0.2-1
     source:
       type: git
       url: https://github.com/ros-controls/gz_ros2_control.git
@@ -3089,7 +3094,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_sensors_vendor-release.git
-      version: 0.4.2-1
+      version: 0.4.3-1
     source:
       test_pull_requests: true
       type: git
@@ -3105,7 +3110,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_sim_vendor-release.git
-      version: 0.5.3-1
+      version: 0.5.5-1
     source:
       test_pull_requests: true
       type: git
@@ -3137,7 +3142,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_transport_vendor-release.git
-      version: 0.4.2-1
+      version: 0.4.3-1
     source:
       test_pull_requests: true
       type: git
@@ -3153,7 +3158,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gz_utils_vendor-release.git
-      version: 0.5.1-1
+      version: 0.5.2-1
     source:
       test_pull_requests: true
       type: git
@@ -3236,17 +3241,171 @@ repositories:
     doc:
       type: git
       url: https://github.com/ROBOTIS-GIT/hls_lfcd_lds_driver.git
-      version: rolling-devel
+      version: main
     release:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/hls_lfcd_lds_driver-release.git
-      version: 2.1.1-2
+      version: 2.1.2-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/hls_lfcd_lds_driver.git
-      version: rolling-devel
+      version: main
     status: developed
+  hpp_affordance:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-affordance.git
+      version: devel
+    status: maintained
+  hpp_baxter:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-baxter.git
+      version: devel
+    status: maintained
+  hpp_bezier_com_traj:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-bezier-com-traj.git
+      version: devel
+    status: maintained
+  hpp_centroidal_dynamics:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-centroidal-dynamics.git
+      version: devel
+    status: maintained
+  hpp_constraints:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-constraints.git
+      version: devel
+    status: maintained
+  hpp_core:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-core.git
+      version: devel
+    status: maintained
+  hpp_environments:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-environments.git
+      version: devel
+    status: maintained
+  hpp_exec:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-exec.git
+      version: devel
+    status: maintained
+  hpp_gepetto_viewer:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-gepetto-viewer.git
+      version: devel
+    status: maintained
+  hpp_manipulation:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-manipulation.git
+      version: devel
+    status: maintained
+  hpp_manipulation_urdf:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-manipulation-urdf.git
+      version: devel
+    status: maintained
+  hpp_pinocchio:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-pinocchio.git
+      version: devel
+    status: maintained
+  hpp_plot:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-plot.git
+      version: devel
+    status: maintained
+  hpp_python:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-python.git
+      version: devel
+    status: maintained
+  hpp_romeo:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-romeo.git
+      version: devel
+    status: maintained
+  hpp_rviz:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-rviz.git
+      version: devel
+    status: maintained
+  hpp_statistics:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-statistics.git
+      version: devel
+    status: maintained
+  hpp_tools:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-tools.git
+      version: devel
+    status: maintained
+  hpp_toppra:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-toppra.git
+      version: devel
+    status: maintained
+  hpp_tutorial:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-tutorial.git
+      version: devel
+    status: maintained
+  hpp_universal_robot:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-universal-robot.git
+      version: devel
+    status: maintained
+  hpp_util:
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/humanoid-path-planner/hpp-util.git
+      version: devel
+    status: maintained
   hri:
     doc:
       type: git
@@ -3391,7 +3550,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/image_common-release.git
-      version: 7.0.4-1
+      version: 7.0.5-1
     source:
       test_pull_requests: true
       type: git
@@ -3417,7 +3576,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/image_pipeline-release.git
-      version: 8.0.1-1
+      version: 8.0.2-1
     source:
       test_pull_requests: true
       type: git
@@ -3459,7 +3618,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/imu_pipeline-release.git
-      version: 0.6.1-2
+      version: 0.6.2-1
     source:
       test_pull_requests: true
       type: git
@@ -3510,7 +3669,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/interactive_markers-release.git
-      version: 2.9.2-1
+      version: 2.9.3-1
     source:
       test_pull_requests: true
       type: git
@@ -3633,6 +3792,44 @@ repositories:
       url: https://github.com/jrl-umi3218/jrl-cmakemodules.git
       version: master
     status: maintained
+  jsk_common:
+    release:
+      packages:
+      - audio_video_recorder
+      - dynamic_tf_publisher
+      - image_view2
+      - jsk_common
+      - jsk_data
+      - jsk_ros1_ros2_compat
+      - jsk_rosbag_tools
+      - jsk_tools
+      - jsk_topic_tools
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/jsk_common-release.git
+      version: 3.0.6-1
+  jsk_common_msgs:
+    doc:
+      type: git
+      url: https://github.com/jsk-ros-pkg/jsk_common_msgs.git
+      version: master
+    release:
+      packages:
+      - jsk_common_msgs
+      - jsk_footstep_msgs
+      - jsk_gui_msgs
+      - jsk_hark_msgs
+      - posedetection_msgs
+      - speech_recognition_msgs
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/jsk_common_msgs-release.git
+      version: 5.0.3-1
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/jsk-ros-pkg/jsk_common_msgs.git
+      version: master
   kddockwidgets_qt6_vendor:
     source:
       type: git
@@ -3700,7 +3897,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/kinematics_interface-release.git
-      version: 2.4.2-1
+      version: 2.4.3-1
     source:
       type: git
       url: https://github.com/ros-controls/kinematics_interface.git
@@ -3711,11 +3908,6 @@ repositories:
       type: git
       url: https://github.com/kobuki-base/kobuki_core.git
       version: release/1.4.x
-    release:
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/kobuki_core-release.git
-      version: 1.4.0-4
     source:
       test_pull_requests: true
       type: git
@@ -3743,11 +3935,6 @@ repositories:
       type: git
       url: https://github.com/kobuki-base/kobuki_velocity_smoother.git
       version: release/0.15.x
-    release:
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/kobuki_velocity_smoother-release.git
-      version: 0.15.1-2
     source:
       test_pull_requests: true
       type: git
@@ -3766,7 +3953,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/kompass-release.git
-      version: 0.6.0-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/automatika-robotics/kompass.git
@@ -3793,7 +3980,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/lanelet2-release.git
-      version: 1.2.1-7
+      version: 1.2.3-1
     source:
       type: git
       url: https://github.com/fzi-forschungszentrum-informatik/lanelet2.git
@@ -3823,7 +4010,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/laser_geometry-release.git
-      version: 3.0.1-1
+      version: 3.0.2-1
     source:
       test_pull_requests: true
       type: git
@@ -3877,7 +4064,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/launch-release.git
-      version: 3.10.1-1
+      version: 3.10.3-1
     source:
       test_pull_requests: true
       type: git
@@ -3942,7 +4129,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/launch_ros-release.git
-      version: 0.30.1-1
+      version: 0.30.3-1
     source:
       test_pull_requests: true
       type: git
@@ -3954,7 +4141,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ld08_driver-release.git
-      version: 1.1.4-2
+      version: 1.1.5-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/ld08_driver.git
@@ -4063,7 +4250,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/libcaer_driver-release.git
-      version: 1.5.6-1
+      version: 1.5.7-1
     source:
       type: git
       url: https://github.com/ros-event-camera/libcaer_driver.git
@@ -4087,16 +4274,16 @@ repositories:
   libcamera:
     doc:
       type: git
-      url: https://git.libcamera.org/libcamera/libcamera.git
+      url: https://gitlab.freedesktop.org/camera/libcamera.git
       version: v0.3.1
     release:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/libcamera-release.git
-      version: 0.7.2-1
+      version: 0.8.0-1
     source:
       type: git
-      url: https://git.libcamera.org/libcamera/libcamera.git
+      url: https://gitlab.freedesktop.org/camera/libcamera.git
       version: master
     status: maintained
   libg2o:
@@ -4143,7 +4330,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/librealsense2-release.git
-      version: 2.58.4-1
+      version: 2.59.2-1
     source:
       type: git
       url: https://github.com/IntelRealSense/librealsense.git
@@ -4191,7 +4378,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/linear-feedback-controller-release.git
-      version: 4.0.4-1
+      version: 4.1.0-1
     source:
       test_commits: false
       type: git
@@ -4264,7 +4451,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/magic_enum-release.git
-      version: 0.9.8-1
+      version: 0.10.0-1
     source:
       type: git
       url: https://github.com/Neargye/magic_enum.git
@@ -4285,7 +4472,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mapviz-release.git
-      version: 4.0.4-1
+      version: 4.3.0-2
     source:
       type: git
       url: https://github.com/swri-robotics/mapviz.git
@@ -4386,7 +4573,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mavlink-gbp-release.git
-      version: 2026.9.9-1
+      version: 2026.11.11-1
     source:
       type: git
       url: https://github.com/mavlink/mavlink-gbp-release.git
@@ -4407,17 +4594,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mavros-release.git
-      version: 2.15.1-1
+      version: 2.17.0-1
     source:
       type: git
       url: https://github.com/mavlink/mavros.git
       version: ros2
-    status: developed
-  memfd_buffer_backend:
-    source:
-      type: git
-      url: https://github.com/dskkato/memfd_buffer_backend.git
-      version: rolling
     status: developed
   menge_vendor:
     doc:
@@ -4428,7 +4609,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/menge_vendor-release.git
-      version: 1.3.0-2
+      version: 1.5.1-1
     source:
       type: git
       url: https://github.com/open-rmf/menge_vendor.git
@@ -4443,7 +4624,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_message_filters-release.git
-      version: 8.0.4-1
+      version: 8.0.5-1
     source:
       test_pull_requests: true
       type: git
@@ -4459,7 +4640,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/message_tf_frame_transformer-release.git
-      version: 1.1.3-3
+      version: 1.2.0-1
     source:
       type: git
       url: https://github.com/ika-rwth-aachen/message_tf_frame_transformer.git
@@ -4528,7 +4709,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/microstrain_inertial-release.git
-      version: 4.9.0-1
+      version: 4.10.1-1
     source:
       test_pull_requests: true
       type: git
@@ -4600,7 +4781,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola-release.git
-      version: 3.2.1-1
+      version: 3.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola.git
@@ -4623,7 +4804,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_academic_datasets-release.git
-      version: 3.0.0-2
+      version: 3.1.1-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_academic_datasets.git
@@ -4638,7 +4819,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_common-release.git
-      version: 0.6.1-1
+      version: 0.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_common.git
@@ -4668,7 +4849,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_imu_preintegration-release.git
-      version: 2.0.0-1
+      version: 3.1.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_imu_preintegration.git
@@ -4683,7 +4864,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_input_ouster-release.git
-      version: 0.1.0-1
+      version: 0.2.1-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_input_ouster.git
@@ -4698,7 +4879,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_input_rosbag1-release.git
-      version: 0.4.0-1
+      version: 0.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_input_rosbag1.git
@@ -4713,10 +4894,25 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_lidar_odometry-release.git
-      version: 3.2.0-1
+      version: 3.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_lidar_odometry.git
+      version: develop
+    status: developed
+  mola_mapper:
+    doc:
+      type: git
+      url: https://github.com/MOLAorg/mola_mapper.git
+      version: develop
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/mola_mapper-release.git
+      version: 0.2.0-1
+    source:
+      type: git
+      url: https://github.com/MOLAorg/mola_mapper.git
       version: develop
     status: developed
   mola_sm_loop_closure:
@@ -4728,7 +4924,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_sm_loop_closure-release.git
-      version: 1.2.2-1
+      version: 1.5.2-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_sm_loop_closure.git
@@ -4749,7 +4945,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_state_estimation-release.git
-      version: 2.4.2-1
+      version: 3.5.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_state_estimation.git
@@ -4764,7 +4960,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_test_datasets-release.git
-      version: 0.5.0-1
+      version: 0.6.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_test_datasets.git
@@ -4849,7 +5045,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/moveit2-release.git
-      version: 2.15.2-1
+      version: 2.15.3-1
     source:
       test_commits: false
       test_pull_requests: false
@@ -4911,7 +5107,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/moveit_task_constructor-release.git
-      version: 0.2.0-1
+      version: 0.2.1-2
     source:
       type: git
       url: https://github.com/moveit/moveit_task_constructor.git
@@ -4945,7 +5141,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mp2p_icp-release.git
-      version: 2.14.1-1
+      version: 3.3.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mp2p_icp.git
@@ -4978,7 +5174,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mqtt_client-release.git
-      version: 2.5.0-1
+      version: 2.5.2-1
     source:
       type: git
       url: https://github.com/ika-rwth-aachen/mqtt_client.git
@@ -5008,6 +5204,7 @@ repositories:
       - mrpt_hwdrivers
       - mrpt_img
       - mrpt_imgui
+      - mrpt_imgui_vendor
       - mrpt_io
       - mrpt_kinematics
       - mrpt_libapps_cli
@@ -5030,7 +5227,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt3-release.git
-      version: 3.2.0-1
+      version: 3.8.0-1
     source:
       type: git
       url: https://github.com/MRPT/mrpt.git
@@ -5066,11 +5263,12 @@ repositories:
       - mrpt_pointcloud_pipeline
       - mrpt_reactivenav2d
       - mrpt_tps_astar_planner
+      - mrpt_trajectory_follower
       - mrpt_tutorials
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_navigation-release.git
-      version: 2.5.0-1
+      version: 2.9.0-1
     source:
       type: git
       url: https://github.com/mrpt-ros-pkg/mrpt_navigation.git
@@ -5082,10 +5280,14 @@ repositories:
       url: https://github.com/MRPT/mrpt_path_planning.git
       version: develop
     release:
+      packages:
+      - mrpt_path_planning
+      - mrpt_path_planning_apps
+      - mrpt_path_planning_core
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_path_planning-release.git
-      version: 1.0.1-1
+      version: 2.1.0-1
     source:
       type: git
       url: https://github.com/MRPT/mrpt_path_planning.git
@@ -5129,11 +5331,12 @@ repositories:
     release:
       packages:
       - mrpt_libros_bridge
+      - rawlog2rosbag
       - rosbag2rawlog
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_ros_bridge-release.git
-      version: 4.0.0-1
+      version: 4.3.0-1
     source:
       type: git
       url: https://github.com/MRPT/mrpt_ros_bridge.git
@@ -5157,7 +5360,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_sensors-release.git
-      version: 0.3.0-1
+      version: 0.5.0-1
     source:
       type: git
       url: https://github.com/mrpt-ros-pkg/mrpt_sensors.git
@@ -5193,7 +5396,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mujoco_ros2_control-release.git
-      version: 0.1.2-1
+      version: 0.1.4-1
     source:
       type: git
       url: https://github.com/ros-controls/mujoco_ros2_control.git
@@ -5208,7 +5411,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mujoco_vendor-release.git
-      version: 0.1.0-1
+      version: 0.1.2-2
     source:
       type: git
       url: https://github.com/pal-robotics/mujoco_vendor.git
@@ -5233,7 +5436,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mvsim-release.git
-      version: 1.4.0-1
+      version: 2.3.0-1
     source:
       test_pull_requests: true
       type: git
@@ -5265,7 +5468,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/nanoflann-release.git
-      version: 1.12.1-1
+      version: 2.0.2-1
     source:
       type: git
       url: https://github.com/jlblancoc/nanoflann.git
@@ -5382,7 +5585,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/network_bridge-release.git
-      version: 3.0.0-2
+      version: 3.1.0-1
     source:
       type: git
       url: https://github.com/brow1633/network_bridge.git
@@ -5397,7 +5600,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/nlohmann_json_schema_validator_vendor-release.git
-      version: 0.5.0-2
+      version: 0.7.0-1
     source:
       type: git
       url: https://github.com/open-rmf/nlohmann_json_schema_validator_vendor.git
@@ -5513,7 +5716,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/novatel_gps_driver-release.git
-      version: 5.0.0-1
+      version: 5.1.0-1
     source:
       type: git
       url: https://github.com/swri-robotics/novatel_gps_driver.git
@@ -5633,7 +5836,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/odom_to_tf_ros2-release.git
-      version: 1.0.8-2
+      version: 1.1.1-3
     source:
       type: git
       url: https://github.com/gstavrinos/odom_to_tf_ros2.git
@@ -5677,7 +5880,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/off_highway_sensor_drivers-release.git
-      version: 1.3.0-2
+      version: 1.4.0-1
     source:
       type: git
       url: https://github.com/bosch-engineering/off_highway_sensor_drivers.git
@@ -5707,7 +5910,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/onnxruntime_vendor-release.git
-      version: 0.1.0-2
+      version: 0.1.1-1
     source:
       type: git
       url: https://github.com/ros-controls/onnxruntime_vendor.git
@@ -5805,6 +6008,25 @@ repositories:
       url: https://github.com/hatchbed/opensw_ros.git
       version: ros2
     status: developed
+  orbbec_camera_v2:
+    doc:
+      type: git
+      url: https://github.com/orbbec/OrbbecSDK_ROS2.git
+      version: v2-main
+    release:
+      packages:
+      - orbbec_camera
+      - orbbec_camera_msgs
+      - orbbec_description
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/orbbec_camera_v2-release.git
+      version: 2.10.7-1
+    source:
+      type: git
+      url: https://github.com/orbbec/OrbbecSDK_ROS2.git
+      version: v2-main
+    status: maintained
   orocos_kdl_vendor:
     release:
       packages:
@@ -6001,7 +6223,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/perception_pcl-release.git
-      version: 2.10.0-1
+      version: 2.11.0-1
     source:
       test_pull_requests: true
       type: git
@@ -6198,21 +6420,6 @@ repositories:
       url: https://github.com/pal-robotics/play_motion_builder.git
       version: humble-devel
     status: developed
-  plotjuggler:
-    doc:
-      type: git
-      url: https://github.com/facontidavide/PlotJuggler.git
-      version: main
-    release:
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/plotjuggler-release.git
-      version: 3.17.2-1
-    source:
-      type: git
-      url: https://github.com/facontidavide/PlotJuggler.git
-      version: main
-    status: developed
   plotjuggler_msgs:
     doc:
       type: git
@@ -6228,21 +6435,6 @@ repositories:
       url: https://github.com/facontidavide/plotjuggler_msgs.git
       version: ros2
     status: developed
-  plotjuggler_ros:
-    doc:
-      type: git
-      url: https://github.com/PlotJuggler/plotjuggler-ros-plugins.git
-      version: main
-    release:
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/plotjuggler-ros-plugins-release.git
-      version: 2.3.1-2
-    source:
-      type: git
-      url: https://github.com/PlotJuggler/plotjuggler-ros-plugins.git
-      version: main
-    status: developed
   pluginlib:
     doc:
       type: git
@@ -6255,7 +6447,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/pluginlib-release.git
-      version: 6.0.2-1
+      version: 6.0.3-1
     source:
       test_pull_requests: true
       type: git
@@ -6289,7 +6481,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/point_cloud_transport-release.git
-      version: 6.0.3-1
+      version: 6.0.5-1
     source:
       test_pull_requests: true
       type: git
@@ -6343,13 +6535,23 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/pointcloud_to_laserscan-release.git
-      version: 2.1.0-2
+      version: 2.1.1-1
     source:
       test_pull_requests: true
       type: git
       url: https://github.com/ros-perception/pointcloud_to_laserscan.git
       version: rolling
     status: maintained
+  polka:
+    doc:
+      type: git
+      url: https://github.com/Pana1v/polka.git
+      version: rolling
+    source:
+      type: git
+      url: https://github.com/Pana1v/polka.git
+      version: rolling
+    status: developed
   polygon_ros:
     doc:
       type: git
@@ -6380,7 +6582,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/pose_cov_ops-release.git
-      version: 0.4.0-2
+      version: 0.5.0-1
     source:
       type: git
       url: https://github.com/mrpt-ros-pkg/pose_cov_ops.git
@@ -6410,7 +6612,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/proxsuite-release.git
-      version: 0.7.3-1
+      version: 0.8.3-1
     source:
       test_commits: false
       type: git
@@ -6544,11 +6746,16 @@ repositories:
       type: git
       url: https://github.com/open-rmf/pybind11_json_vendor.git
       version: main
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/pybind11_json_vendor-release.git
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/open-rmf/pybind11_json_vendor.git
       version: main
-    status: unmaintained
+    status: developed
   pybind11_vendor:
     doc:
       type: git
@@ -6574,7 +6781,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/pymoveit2-release.git
-      version: 5.0.0-1
+      version: 5.1.0-1
     source:
       type: git
       url: https://github.com/AndrejOrsula/pymoveit2.git
@@ -6622,7 +6829,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/python_qt_binding-release.git
-      version: 2.6.2-1
+      version: 2.6.4-1
     source:
       test_pull_requests: true
       type: git
@@ -6638,26 +6845,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/qml6_ros2_plugin-release.git
-      version: 4.26.42-2
+      version: 5.26.120-1
     source:
       type: git
       url: https://github.com/StefanFabian/qml6_ros2_plugin.git
       version: rolling
-    status: developed
-  qml_ros2_plugin:
-    doc:
-      type: git
-      url: https://github.com/StefanFabian/qml_ros2_plugin.git
-      version: master
-    release:
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/qml_ros2_plugin-release.git
-      version: 3.26.30-2
-    source:
-      type: git
-      url: https://github.com/StefanFabian/qml_ros2_plugin.git
-      version: master
     status: developed
   qpoases_vendor:
     release:
@@ -6686,7 +6878,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/qt_gui_core-release.git
-      version: 3.0.3-1
+      version: 3.0.4-1
     source:
       test_pull_requests: true
       type: git
@@ -6792,7 +6984,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rc_dynamics_api-release.git
-      version: 0.10.5-2
+      version: 0.10.7-1
     source:
       test_pull_requests: true
       type: git
@@ -6824,7 +7016,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rc_genicam_driver_ros2-release.git
-      version: 0.4.0-2
+      version: 0.4.3-1
     source:
       test_pull_requests: true
       type: git
@@ -6843,7 +7035,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rc_reason_clients-release.git
-      version: 0.5.0-2
+      version: 0.6.1-1
     source:
       test_pull_requests: true
       type: git
@@ -6880,7 +7072,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rcl-release.git
-      version: 10.5.2-1
+      version: 10.6.2-1
     source:
       test_pull_requests: true
       type: git
@@ -6907,7 +7099,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rcl_interfaces-release.git
-      version: 2.5.1-1
+      version: 2.5.2-1
     source:
       test_pull_requests: true
       type: git
@@ -6928,11 +7120,21 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rcl_logging-release.git
-      version: 3.5.0-1
+      version: 3.5.2-1
     source:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/rcl_logging.git
+      version: rolling
+    status: maintained
+  rcl_logging_journal:
+    doc:
+      type: git
+      url: https://github.com/fujitatomoya/rcl_logging_journal.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/fujitatomoya/rcl_logging_journal.git
       version: rolling
     status: maintained
   rcl_logging_rcutils:
@@ -6996,7 +7198,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rclcpp-release.git
-      version: 33.1.0-1
+      version: 33.2.1-1
     source:
       test_pull_requests: true
       type: git
@@ -7012,7 +7214,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rclpy-release.git
-      version: 11.0.3-1
+      version: 11.0.4-1
     source:
       test_pull_requests: true
       type: git
@@ -7028,7 +7230,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rcpputils-release.git
-      version: 2.15.2-1
+      version: 2.15.5-1
     source:
       test_pull_requests: true
       type: git
@@ -7079,7 +7281,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rcutils-release.git
-      version: 7.2.2-1
+      version: 7.2.3-1
     source:
       test_pull_requests: true
       type: git
@@ -7109,7 +7311,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/realsense-ros-release.git
-      version: 4.58.4-1
+      version: 4.59.2-1
     source:
       type: git
       url: https://github.com/IntelRealSense/realsense-ros.git
@@ -7127,7 +7329,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/realtime_support-release.git
-      version: 1.0.1-1
+      version: 1.0.2-1
     source:
       test_pull_requests: true
       type: git
@@ -7143,7 +7345,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/realtime_tools-release.git
-      version: 5.3.0-1
+      version: 5.6.0-1
     source:
       type: git
       url: https://github.com/ros-controls/realtime_tools.git
@@ -7188,7 +7390,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/resource_retriever-release.git
-      version: 3.10.1-1
+      version: 3.10.2-1
     source:
       test_pull_requests: true
       type: git
@@ -7208,7 +7410,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/resource_retriever_service-release.git
-      version: 1.0.2-1
+      version: 1.0.3-1
     source:
       test_pull_requests: true
       type: git
@@ -7236,10 +7438,25 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rko_lio-release.git
-      version: 0.4.0-1
+      version: 0.4.2-1
     source:
       type: git
       url: https://github.com/PRBonn/rko_lio.git
+      version: master
+    status: developed
+  rko_slam:
+    doc:
+      type: git
+      url: https://github.com/PRBonn/rko_slam.git
+      version: master
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/rko_slam-release.git
+      version: 0.0.7-1
+    source:
+      type: git
+      url: https://github.com/PRBonn/rko_slam.git
       version: master
     status: developed
   rmf_api_msgs:
@@ -7251,7 +7468,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_api_msgs-release.git
-      version: 0.5.0-2
+      version: 0.7.1-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_api_msgs.git
@@ -7266,7 +7483,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_battery-release.git
-      version: 0.4.0-2
+      version: 0.6.1-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_battery.git
@@ -7281,7 +7498,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_building_map_msgs-release.git
-      version: 1.5.0-2
+      version: 1.8.0-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_building_map_msgs.git
@@ -7319,7 +7536,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_demos-release.git
-      version: 2.8.2-3
+      version: 2.11.0-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_demos.git
@@ -7345,10 +7562,11 @@ repositories:
       - rmf_task_msgs
       - rmf_traffic_msgs
       - rmf_workcell_msgs
+      - rmf_zone_msgs
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_internal_msgs-release.git
-      version: 4.0.0-2
+      version: 4.3.0-2
     source:
       type: git
       url: https://github.com/open-rmf/rmf_internal_msgs.git
@@ -7371,7 +7589,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_ros2-release.git
-      version: 2.12.0-2
+      version: 2.15.0-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_ros2.git
@@ -7390,7 +7608,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_simulation-release.git
-      version: 2.6.1-2
+      version: 2.8.1-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_simulation.git
@@ -7408,7 +7626,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_task-release.git
-      version: 2.9.0-2
+      version: 2.12.0-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_task.git
@@ -7426,7 +7644,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_traffic-release.git
-      version: 3.7.0-2
+      version: 3.10.0-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_traffic.git
@@ -7446,7 +7664,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_traffic_editor-release.git
-      version: 1.14.0-2
+      version: 1.16.0-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_traffic_editor.git
@@ -7461,7 +7679,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_utils-release.git
-      version: 1.7.0-2
+      version: 1.9.1-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_utils.git
@@ -7501,7 +7719,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_visualization-release.git
-      version: 2.5.1-2
+      version: 2.8.0-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_visualization.git
@@ -7516,7 +7734,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_visualization_msgs-release.git
-      version: 1.5.0-2
+      version: 1.7.1-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_visualization_msgs.git
@@ -7535,7 +7753,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw-release.git
-      version: 7.11.2-1
+      version: 7.11.4-1
     source:
       test_pull_requests: true
       type: git
@@ -7555,7 +7773,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_connextdds-release.git
-      version: 1.3.0-2
+      version: 1.3.2-1
     source:
       type: git
       url: https://github.com/ros2/rmw_connextdds.git
@@ -7572,7 +7790,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_cyclonedds-release.git
-      version: 4.2.1-1
+      version: 4.2.3-1
     source:
       test_pull_requests: true
       type: git
@@ -7588,7 +7806,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_dds_common-release.git
-      version: 6.1.2-1
+      version: 6.1.3-1
     source:
       test_pull_requests: true
       type: git
@@ -7604,7 +7822,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_desert-release.git
-      version: 4.0.2-1
+      version: 5.0.0-1
     source:
       type: git
       url: https://github.com/signetlabdei/rmw_desert.git
@@ -7630,12 +7848,10 @@ repositories:
     release:
       packages:
       - rmw_fastrtps_cpp
-      - rmw_fastrtps_dynamic_cpp
-      - rmw_fastrtps_shared_cpp
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_fastrtps-release.git
-      version: 9.6.0-1
+      version: 9.6.3-1
     source:
       test_pull_requests: true
       type: git
@@ -7668,7 +7884,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_implementation-release.git
-      version: 3.2.1-1
+      version: 3.2.4-1
     source:
       test_pull_requests: true
       type: git
@@ -7687,7 +7903,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_int2dds-release.git
-      version: 0.1.5-1
+      version: 1.0.1-1
     source:
       type: git
       url: https://github.com/IntellectusCorp/rmw_int2dds.git
@@ -7709,6 +7925,21 @@ repositories:
       url: https://github.com/greenstonesoft/rmw_swiftdds.git
       version: rolling
     status: developed
+  rmw_unix_socket_cpp:
+    doc:
+      type: git
+      url: https://github.com/benaliabderrahmane/rmw_unix_socket_cpp.git
+      version: main
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/rmw_unix_socket_cpp-release.git
+      version: 0.6.0-1
+    source:
+      type: git
+      url: https://github.com/benaliabderrahmane/rmw_unix_socket_cpp.git
+      version: main
+    status: developed
   rmw_zenoh:
     doc:
       type: git
@@ -7722,7 +7953,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_zenoh-release.git
-      version: 0.13.0-1
+      version: 0.14.2-1
     source:
       type: git
       url: https://github.com/ros2/rmw_zenoh.git
@@ -7748,7 +7979,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/roboplan-release.git
-      version: 0.7.0-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/open-planning/roboplan.git
@@ -7769,7 +8000,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/roboplan_ros-release.git
-      version: 0.7.0-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/open-planning/roboplan-ros.git
@@ -7812,7 +8043,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/robot_localization-release.git
-      version: 3.10.1-1
+      version: 4.0.0-1
     source:
       test_pull_requests: true
       type: git
@@ -7828,19 +8059,40 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/robot_state_publisher-release.git
-      version: 3.6.2-1
+      version: 3.6.3-1
     source:
       test_pull_requests: true
       type: git
       url: https://github.com/ros/robot_state_publisher.git
       version: rolling
     status: maintained
+  robotiq-ros:
+    doc:
+      type: git
+      url: https://github.com/robotiq/robotiq-ros.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/robotiq/robotiq-ros.git
+      version: main
+    status: developed
+  robotis_interfaces:
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/robotis_interfaces-release.git
+      version: 1.3.0-1
+    source:
+      type: git
+      url: https://github.com/ROBOTIS-GIT/robotis_interfaces.git
+      version: main
+    status: developed
   robotraconteur:
     release:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/robotraconteur-release.git
-      version: 1.2.8-1
+      version: 1.3.2-1
     source:
       type: git
       url: https://github.com/robotraconteur/robotraconteur.git
@@ -7851,7 +8103,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/robotraconteur_companion-release.git
-      version: 0.4.3-1
+      version: 0.4.4-1
     source:
       type: git
       url: https://github.com/robotraconteur/robotraconteur_companion.git
@@ -7867,7 +8119,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/robstride_ros2-release.git
-      version: 0.2.0-1
+      version: 0.3.0-1
     source:
       type: git
       url: https://github.com/s2015-turtle/robstride_ros2.git
@@ -7937,7 +8189,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_control-release.git
-      version: 6.10.1-1
+      version: 6.14.0-1
     source:
       type: git
       url: https://github.com/ros-controls/ros2_control.git
@@ -7969,6 +8221,7 @@ repositories:
       - admittance_controller
       - battery_state_broadcaster
       - bicycle_steering_controller
+      - cartesian_trajectory_controller
       - chained_filter_controller
       - diff_drive_controller
       - force_torque_sensor_broadcaster
@@ -7996,7 +8249,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_controllers-release.git
-      version: 6.9.0-1
+      version: 6.11.1-1
     source:
       type: git
       url: https://github.com/ros-controls/ros2_controllers.git
@@ -8021,10 +8274,10 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_eventdispatch-release.git
-      version: 0.2.29-1
+      version: 0.3.2-1
     source:
       type: git
-      url: https://github.com/cyan-at/ros2_eventdispatch.git
+      url: https://github.com/pontlabsai/ros2_eventdispatch.git
       version: main
     status: developed
   ros2_fmt_logger:
@@ -8063,6 +8316,21 @@ repositories:
     source:
       type: git
       url: https://github.com/Kinovarobotics/ros2_kortex.git
+      version: main
+    status: developed
+  ros2_pulse:
+    doc:
+      type: git
+      url: https://github.com/TanayK07/ros2_pulse.git
+      version: main
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/ros2_pulse-release.git
+      version: 0.9.3-1
+    source:
+      type: git
+      url: https://github.com/TanayK07/ros2_pulse.git
       version: main
     status: developed
   ros2_robotiq_gripper:
@@ -8157,10 +8425,15 @@ repositories:
       version: rolling
     status: developed
   ros2ai:
+    doc:
+      type: git
+      url: https://github.com/fujitatomoya/ros2ai.git
+      version: rolling
     release:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros2ai-release.git
+      version: 1.0.0-1
     source:
       type: git
       url: https://github.com/fujitatomoya/ros2ai.git
@@ -8192,7 +8465,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros2cli-release.git
-      version: 0.42.0-1
+      version: 0.42.2-1
     source:
       test_pull_requests: true
       type: git
@@ -8246,7 +8519,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros_babel_fish-release.git
-      version: 5.26.90-1
+      version: 5.26.110-1
     source:
       type: git
       url: https://github.com/LOEWE-emergenCITY/ros2_babel_fish.git
@@ -8315,7 +8588,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros_ign-release.git
-      version: 4.0.1-1
+      version: 4.0.3-1
     source:
       test_pull_requests: true
       type: git
@@ -8397,7 +8670,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros_tutorials-release.git
-      version: 1.11.3-1
+      version: 1.11.4-1
     source:
       test_pull_requests: true
       type: git
@@ -8505,7 +8778,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosbag_timing_inspector-release.git
-      version: 1.0.2-1
+      version: 1.1.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/rosbag_timing_inspector.git
@@ -8528,7 +8801,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosbridge_suite-release.git
-      version: 4.2.1-1
+      version: 4.3.0-1
     source:
       test_pull_requests: true
       type: git
@@ -8562,7 +8835,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl-release.git
-      version: 5.3.1-2
+      version: 5.3.3-1
     source:
       test_pull_requests: true
       type: git
@@ -8640,7 +8913,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl_dds-release.git
-      version: 0.14.0-1
+      version: 0.14.1-1
     source:
       test_pull_requests: true
       type: git
@@ -8675,7 +8948,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl_dynamic_typesupport-release.git
-      version: 0.5.0-1
+      version: 0.5.1-1
     source:
       test_pull_requests: true
       type: git
@@ -8691,7 +8964,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl_dynamic_typesupport_fastrtps-release.git
-      version: 0.6.0-1
+      version: 0.6.1-1
     source:
       test_pull_requests: true
       type: git
@@ -8709,7 +8982,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl_python-release.git
-      version: 0.28.0-1
+      version: 0.28.1-1
     source:
       test_pull_requests: true
       type: git
@@ -8725,7 +8998,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl_runtime_py-release.git
-      version: 0.16.0-1
+      version: 0.16.1-1
     source:
       test_pull_requests: true
       type: git
@@ -8761,7 +9034,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl_typesupport-release.git
-      version: 3.5.0-1
+      version: 3.5.2-1
     source:
       test_pull_requests: true
       type: git
@@ -8780,7 +9053,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl_typesupport_fastrtps-release.git
-      version: 3.10.1-2
+      version: 3.10.2-1
     source:
       test_pull_requests: true
       type: git
@@ -8877,7 +9150,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rplidar_driver-release.git
-      version: 1.4.1-1
+      version: 1.4.2-1
     source:
       type: git
       url: https://github.com/frozenreboot/rplidar_driver.git
@@ -8945,7 +9218,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt-release.git
-      version: 2.0.4-1
+      version: 2.0.5-1
     source:
       test_pull_requests: true
       type: git
@@ -8961,7 +9234,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_action-release.git
-      version: 3.0.0-1
+      version: 3.0.1-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_action.git
@@ -8979,7 +9252,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_bag-release.git
-      version: 2.3.5-1
+      version: 2.3.6-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_bag.git
@@ -9009,7 +9282,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_console-release.git
-      version: 3.0.2-1
+      version: 3.0.3-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_console.git
@@ -9088,7 +9361,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_image_view-release.git
-      version: 2.0.6-1
+      version: 2.0.7-1
     source:
       test_pull_requests: true
       type: git
@@ -9134,11 +9407,22 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_msg-release.git
-      version: 2.0.3-1
+      version: 2.0.4-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_msg.git
       version: rolling
+    status: maintained
+  rqt_multiplot:
+    release:
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/rqt_multiplot_plugin-release.git
+      version: 0.1.0-1
+    source:
+      type: git
+      url: https://github.com/samuelba/rqt_multiplot_plugin.git
+      version: main
     status: maintained
   rqt_plot:
     doc:
@@ -9149,7 +9433,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_plot-release.git
-      version: 2.0.2-1
+      version: 2.0.3-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_plot.git
@@ -9164,7 +9448,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_publisher-release.git
-      version: 2.0.2-1
+      version: 2.0.3-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_publisher.git
@@ -9194,7 +9478,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_reconfigure-release.git
-      version: 2.0.3-1
+      version: 2.0.4-1
     source:
       test_pull_requests: true
       type: git
@@ -9225,7 +9509,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_robot_monitor-release.git
-      version: 1.0.6-2
+      version: 1.0.7-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_robot_monitor.git
@@ -9255,7 +9539,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_runtime_monitor-release.git
-      version: 1.0.0-5
+      version: 1.0.1-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_runtime_monitor.git
@@ -9270,7 +9554,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_service_caller-release.git
-      version: 2.0.2-1
+      version: 2.0.3-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_service_caller.git
@@ -9300,7 +9584,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_srv-release.git
-      version: 2.0.0-1
+      version: 2.0.1-1
     source:
       type: git
       url: https://github.com/ros-visualization/rqt_srv.git
@@ -9330,7 +9614,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rqt_topic-release.git
-      version: 3.0.3-1
+      version: 3.0.4-1
     source:
       test_pull_requests: true
       type: git
@@ -9408,7 +9692,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rtabmap-release.git
-      version: 0.22.1-2
+      version: 0.23.14-1
     source:
       type: git
       url: https://github.com/introlab/rtabmap.git
@@ -9419,6 +9703,25 @@ repositories:
       type: git
       url: https://github.com/introlab/rtabmap_ros.git
       version: rolling-devel
+    release:
+      packages:
+      - rtabmap_conversions
+      - rtabmap_demos
+      - rtabmap_examples
+      - rtabmap_launch
+      - rtabmap_msgs
+      - rtabmap_odom
+      - rtabmap_python
+      - rtabmap_ros
+      - rtabmap_rviz_plugins
+      - rtabmap_slam
+      - rtabmap_sync
+      - rtabmap_util
+      - rtabmap_viz
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/rtabmap_ros-release.git
+      version: 0.23.13-2
     source:
       type: git
       url: https://github.com/introlab/rtabmap_ros.git
@@ -9448,7 +9751,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rtest-release.git
-      version: 0.2.4-1
+      version: 0.2.5-1
     source:
       type: git
       url: https://github.com/Beam-and-Spyrosoft/rtest.git
@@ -9497,7 +9800,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rviz-release.git
-      version: 16.0.3-1
+      version: 17.0.0-1
     source:
       test_pull_requests: true
       type: git
@@ -9531,7 +9834,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rviz_satellite-release.git
-      version: 4.3.1-1
+      version: 4.4.1-1
     source:
       type: git
       url: https://github.com/nobleo/rviz_satellite.git
@@ -9602,7 +9905,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/sdformat_vendor-release.git
-      version: 0.4.2-1
+      version: 0.4.3-1
     source:
       test_pull_requests: true
       type: git
@@ -9628,7 +9931,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/septentrio_gnss_driver_ros2-release.git
-      version: 1.4.8-3
+      version: 1.5.0-1
     source:
       test_pull_requests: true
       type: git
@@ -9650,6 +9953,22 @@ repositories:
       url: https://github.com/Barry-Xu-2018/ros2_service_load_balancing.git
       version: main
     status: developed
+  shmem_buffer_backend:
+    release:
+      packages:
+      - shmem_buffer
+      - shmem_buffer_backend
+      - shmem_buffer_backend_msgs
+      - shmem_buffer_backend_py
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/shmem_buffer_backend-release.git
+      version: 0.1.1-1
+    source:
+      type: git
+      url: https://github.com/dskkato/shmem_buffer_backend.git
+      version: rolling
+    status: developed
   sick_safetyscanners2:
     doc:
       type: git
@@ -9659,7 +9978,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/sick_safetyscanners2-release.git
-      version: 1.0.5-1
+      version: 1.1.0-1
     source:
       type: git
       url: https://github.com/SICKAG/sick_safetyscanners2.git
@@ -9674,7 +9993,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/sick_safetyscanners2_interfaces-release.git
-      version: 1.0.0-2
+      version: 1.0.1-1
     source:
       type: git
       url: https://github.com/SICKAG/sick_safetyscanners2_interfaces.git
@@ -9689,7 +10008,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/sick_safetyscanners_base-release.git
-      version: 1.0.3-2
+      version: 2.0.0-1
     source:
       type: git
       url: https://github.com/SICKAG/sick_safetyscanners_base.git
@@ -9985,7 +10304,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/sros2-release.git
-      version: 0.17.0-1
+      version: 0.17.1-1
     source:
       test_pull_requests: true
       type: git
@@ -10001,7 +10320,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/steering_functions-release.git
-      version: 0.3.0-2
+      version: 0.3.0-3
     source:
       type: git
       url: https://github.com/hbanzhaf/steering_functions.git
@@ -10126,7 +10445,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/teleop_tools-release.git
-      version: 2.0.0-2
+      version: 2.1.0-1
     source:
       type: git
       url: https://github.com/ros-teleop/teleop_tools.git
@@ -10320,6 +10639,12 @@ repositories:
       url: https://github.com/ros2/tlsf.git
       version: rolling
     status: maintained
+  tobas:
+    source:
+      type: git
+      url: https://github.com/TobasFlightControl/tobas.git
+      version: rolling
+    status: developed
   topic_based_hardware_interfaces:
     doc:
       type: git
@@ -10328,11 +10653,12 @@ repositories:
     release:
       packages:
       - cm_topic_hardware_component
+      - joint_command_topic_hardware_interface
       - joint_state_topic_hardware_interface
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/topic_based_hardware-release.git
-      version: 1.1.0-1
+      version: 1.2.0-1
     source:
       type: git
       url: https://github.com/ros-controls/topic_based_hardware_interfaces.git
@@ -10350,8 +10676,9 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/topic_tools-release.git
-      version: 1.6.0-1
+      version: 1.6.1-1
     source:
+      test_pull_requests: true
       type: git
       url: https://github.com/ros-tooling/topic_tools.git
       version: rolling
@@ -10365,7 +10692,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/toppra-release.git
-      version: 0.6.10-1
+      version: 0.6.11-1
     source:
       type: git
       url: https://github.com/hungpham2511/toppra.git
@@ -10651,6 +10978,16 @@ repositories:
       url: https://github.com/tuw-robotics/tuw_msgs.git
       version: ros2
     status: developed
+  tuw_robotics:
+    doc:
+      type: git
+      url: https://github.com/tuw-robotics/tuw_robotics.git
+      version: rolling
+    source:
+      type: git
+      url: https://github.com/tuw-robotics/tuw_robotics.git
+      version: rolling
+    status: maintained
   tvm_vendor:
     doc:
       type: git
@@ -10778,7 +11115,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/unbag-release.git
-      version: 1.3.1-2
+      version: 1.3.2-1
     source:
       type: git
       url: https://github.com/ika-rwth-aachen/ros2_unbag.git
@@ -10804,7 +11141,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/unique_identifier_msgs-release.git
-      version: 2.9.0-1
+      version: 2.9.1-1
     source:
       test_pull_requests: true
       type: git
@@ -10820,7 +11157,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/Universal_Robots_Client_Library-release.git
-      version: 2.15.2-1
+      version: 2.18.0-1
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_Client_Library.git
@@ -10835,7 +11172,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ur_description-release.git
-      version: 4.3.1-1
+      version: 4.4.1-1
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_ROS2_Description.git
@@ -10850,7 +11187,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ur_msgs-release.git
-      version: 3.0.0-1
+      version: 3.1.0-1
     source:
       type: git
       url: https://github.com/ros-industrial/ur_msgs.git
@@ -10872,7 +11209,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/Universal_Robots_ROS2_Driver-release.git
-      version: 7.1.0-1
+      version: 7.3.0-1
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver.git
@@ -10887,7 +11224,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ur_simulation_gz-release.git
-      version: 2.5.0-2
+      version: 3.0.0-1
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation.git
@@ -10986,7 +11323,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/urdfdom-release.git
-      version: 6.0.1-1
+      version: 6.0.2-1
     source:
       test_pull_requests: true
       type: git
@@ -11156,7 +11493,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/vision_msgs-release.git
-      version: 4.2.0-2
+      version: 4.3.0-1
     source:
       test_pull_requests: true
       type: git
@@ -11190,7 +11527,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/vision_opencv-release.git
-      version: 4.1.0-2
+      version: 4.1.1-1
     source:
       test_pull_requests: true
       type: git
@@ -11237,7 +11574,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/vrpn-release.git
-      version: 7.35.0-21
+      version: 7.36.0-1
     source:
       test_commits: false
       test_pull_requests: false
@@ -11254,7 +11591,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/vrpn_mocap-release.git
-      version: 1.1.0-4
+      version: 1.2.0-1
     source:
       type: git
       url: https://github.com/alvinsunyixiao/vrpn_mocap.git
@@ -11346,7 +11683,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/xacro-release.git
-      version: 2.1.1-2
+      version: 2.1.2-1
     source:
       type: git
       url: https://github.com/ros/xacro.git
@@ -11384,7 +11721,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/yasmin-release.git
-      version: 6.1.2-1
+      version: 6.1.4-1
     source:
       type: git
       url: https://github.com/uleroboticsgroup/yasmin.git
@@ -11419,7 +11756,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/zed-ros2-description-release.git
-      version: 0.1.5-1
+      version: 0.2.0-1
     source:
       type: git
       url: https://github.com/stereolabs/zed-ros2-description.git
@@ -11436,11 +11773,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/zed-ros2-interfaces-release.git
-      version: 5.3.0-2
+      version: 5.6.0-1
     source:
       type: git
       url: https://github.com/stereolabs/zed-ros2-interfaces.git
-      version: rolling
+      version: master
     status: maintained
   zenoh_bridge_dds:
     doc:

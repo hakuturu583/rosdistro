@@ -22,10 +22,11 @@ repositories:
       - navmap_ros
       - navmap_ros_interfaces
       - navmap_rviz_plugin
+      - navmap_tools
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/EasyNavigation/NavMap-release.git
-      version: 0.3.0-1
+      version: 0.7.0-1
     source:
       type: git
       url: https://github.com/EasyNavigation/NavMap.git
@@ -203,33 +204,6 @@ repositories:
       url: https://github.com/robosoft-ai/ai_prompt_msgs.git
       version: main
     status: developed
-  ai_worker:
-    doc:
-      type: git
-      url: https://github.com/ROBOTIS-GIT/ai_worker.git
-      version: jazzy
-    release:
-      packages:
-      - ffw
-      - ffw_bringup
-      - ffw_description
-      - ffw_joint_trajectory_command_broadcaster
-      - ffw_joystick_controller
-      - ffw_moveit_config
-      - ffw_navigation
-      - ffw_robot_manager
-      - ffw_spring_actuator_controller
-      - ffw_swerve_drive_controller
-      - ffw_teleop
-      tags:
-        release: release/jazzy/{package}/{version}
-      url: https://github.com/ros2-gbp/ai_worker-release.git
-      version: 1.2.1-1
-    source:
-      type: git
-      url: https://github.com/ROBOTIS-GIT/ai_worker.git
-      version: jazzy
-    status: developed
   ament_acceleration:
     doc:
       type: git
@@ -292,7 +266,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ament_cmake-release.git
-      version: 2.5.6-2
+      version: 2.5.7-1
     source:
       test_pull_requests: true
       type: git
@@ -631,7 +605,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/aruco_ros-release.git
-      version: 5.0.5-1
+      version: 5.0.6-1
     source:
       type: git
       url: https://github.com/pal-robotics/aruco_ros.git
@@ -717,7 +691,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/audio_common-release.git
-      version: 0.4.1-1
+      version: 0.4.2-1
     source:
       type: git
       url: https://github.com/ros-drivers/audio_common.git
@@ -740,7 +714,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/autoapms-release.git
-      version: 1.5.1-1
+      version: 1.7.0-1
     source:
       type: git
       url: https://github.com/AutoAPMS/auto-apms.git
@@ -755,7 +729,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/automatika_embodied_agents-release.git
-      version: 0.7.4-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/automatika-robotics/ros-agents.git
@@ -770,7 +744,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/automatika_ros_sugar-release.git
-      version: 0.7.1-1
+      version: 0.8.2-1
     source:
       type: git
       url: https://github.com/automatika-robotics/ros-sugar.git
@@ -836,7 +810,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/autoware_cmake-release.git
-      version: 1.4.0-1
+      version: 1.5.0-1
     source:
       type: git
       url: https://github.com/autowarefoundation/autoware_cmake.git
@@ -1073,7 +1047,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/clearpath-gbp/axis_camera-release.git
-      version: 3.0.2-1
+      version: 3.0.3-1
     source:
       type: git
       url: https://github.com/ros-drivers/axis_camera.git
@@ -1093,6 +1067,16 @@ repositories:
       type: git
       url: https://github.com/Azure/azure-iot-sdk-c.git
       version: main
+    status: maintained
+  b_robotized_moveit_plugins:
+    doc:
+      type: git
+      url: https://github.com/b-robotized/b_robotized_moveit_plugins.git
+      version: master
+    source:
+      type: git
+      url: https://github.com/b-robotized/b_robotized_moveit_plugins.git
+      version: master
     status: maintained
   backward_ros:
     doc:
@@ -1170,6 +1154,11 @@ repositories:
       url: https://github.com/b-robotized/beckhoff_ads_driver-release.git
       version: 1.0.0-1
     status: maintained
+  behaviortree_cpp_pluginlib:
+    source:
+      type: git
+      url: https://github.com/polymathrobotics/behaviortree_cpp_pluginlib.git
+      version: main
   behaviortree_cpp_v3:
     doc:
       type: git
@@ -1196,7 +1185,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/behaviortree_cpp_v4-release.git
-      version: 4.10.0-1
+      version: 4.11.1-1
     source:
       type: git
       url: https://github.com/BehaviorTree/BehaviorTree.CPP.git
@@ -1315,6 +1304,21 @@ repositories:
       url: https://github.com/nobleo/boost_sml_vendor.git
       version: main
     status: maintained
+  btick:
+    doc:
+      type: git
+      url: https://github.com/SherifFathey/btick_docs.git
+      version: main
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/SherifFathey/btick-release.git
+      version: 1.0.1-1
+    source:
+      type: git
+      url: https://github.com/SherifFathey/btick.git
+      version: main
+    status: developed
   callback_isolated_executor:
     doc:
       type: git
@@ -1347,7 +1351,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/camera_aravis2-release.git
-      version: 1.2.0-1
+      version: 1.3.0-1
     source:
       test_pull_requests: true
       type: git
@@ -1363,7 +1367,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/camera_ros-release.git
-      version: 0.7.0-1
+      version: 0.8.1-1
     source:
       type: git
       url: https://github.com/christianrauch/camera_ros.git
@@ -1398,6 +1402,21 @@ repositories:
       url: https://github.com/clearpathrobotics/canopen_inventus.git
       version: jazzy
     status: developed
+  cartesian_limit_adapter:
+    doc:
+      type: git
+      url: https://github.com/LaurusAg/cartesian_limit_adapter.git
+      version: main
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/LaurusAg/cartesian_limit_adapter-release.git
+      version: 0.1.0-1
+    source:
+      type: git
+      url: https://github.com/LaurusAg/cartesian_limit_adapter.git
+      version: main
+    status: maintained
   cartographer:
     doc:
       type: git
@@ -1443,10 +1462,11 @@ repositories:
       packages:
       - cascade_lifecycle_msgs
       - rclcpp_cascade_lifecycle
+      - rclpy_cascade_lifecycle
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/cascade_lifecycle-release.git
-      version: 2.0.0-3
+      version: 2.0.7-1
     source:
       type: git
       url: https://github.com/fmrico/cascade_lifecycle.git
@@ -1522,7 +1542,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/clearpath-gbp/clearpath_common-release.git
-      version: 2.9.17-1
+      version: 2.9.19-1
     source:
       type: git
       url: https://github.com/clearpathrobotics/clearpath_common.git
@@ -1591,7 +1611,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/clearpath-gbp/clearpath_nav2_demos-release.git
-      version: 2.8.1-1
+      version: 2.9.0-1
     source:
       type: git
       url: https://github.com/clearpathrobotics/clearpath_nav2_demos.git
@@ -1625,7 +1645,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/clearpath-gbp/clearpath_simulator-release.git
-      version: 2.9.4-1
+      version: 2.9.6-1
     source:
       type: git
       url: https://github.com/clearpathrobotics/clearpath_simulator.git
@@ -1706,7 +1726,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/facontidavide/cloudini-release.git
-      version: 1.1.0-1
+      version: 1.5.0-1
     source:
       test_pull_requests: true
       type: git
@@ -1772,7 +1792,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/coin_d4_driver-release.git
-      version: 1.0.1-1
+      version: 1.0.2-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/coin_d4_driver.git
@@ -1916,7 +1936,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/control_msgs-release.git
-      version: 5.10.0-1
+      version: 5.11.0-1
     source:
       type: git
       url: https://github.com/ros-controls/control_msgs.git
@@ -2003,11 +2023,12 @@ repositories:
       - cras_bag_tools
       - cras_cpp_common
       - cras_lint
+      - cras_py_common
       - cras_topic_tools
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/cras_ros_utils-release.git
-      version: 4.0.2-1
+      version: 4.1.0-1
     source:
       type: git
       url: https://github.com/ctu-vras/ros-utils.git
@@ -2206,7 +2227,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/DataspeedInc-release/dataspeed_can-release.git
-      version: 2.0.7-1
+      version: 2.0.8-1
     source:
       type: git
       url: https://bitbucket.org/dataspeedinc/dataspeed_can.git
@@ -2231,6 +2252,16 @@ repositories:
       type: git
       url: https://bitbucket.org/dataspeedinc/dbw_ros.git
       version: ros2
+    status: developed
+  decision-node-ros2:
+    doc:
+      type: git
+      url: https://github.com/Bynn-Intelligence/decision-node-ros2.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/Bynn-Intelligence/decision-node-ros2.git
+      version: main
     status: developed
   demos:
     doc:
@@ -2307,7 +2338,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/luxonis/depthai-core-release.git
-      version: 2.31.1-1
+      version: 2.33.0-1
     source:
       type: git
       url: https://github.com/luxonis/depthai-core.git
@@ -2330,7 +2361,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/luxonis/depthai-ros-release.git
-      version: 2.12.2-1
+      version: 2.13.0-1
     source:
       test_pull_requests: true
       type: git
@@ -2354,7 +2385,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/luxonis/depthai-ros-v3-release.git
-      version: 3.2.1-1
+      version: 3.5.0-1
     source:
       test_pull_requests: true
       type: git
@@ -2370,7 +2401,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/luxonis/depthai-core-v3-release.git
-      version: 3.10.0-1
+      version: 3.13.0-1
     source:
       test_pull_requests: true
       type: git
@@ -2417,6 +2448,15 @@ repositories:
       version: ros2-jazzy
     status: maintained
   dispatcher:
+    doc:
+      type: git
+      url: https://github.com/nasa-jpl/dispatcher.git
+      version: master
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/dispatcher-release.git
+      version: 0.4.4-1
     source:
       type: git
       url: https://github.com/nasa-jpl/dispatcher.git
@@ -2480,6 +2520,25 @@ repositories:
       url: https://github.com/pradyum/dual_laser_merger.git
       version: jazzy
     status: developed
+  dynamic_message_introspection:
+    doc:
+      type: git
+      url: https://github.com/osrf/dynamic_message_introspection.git
+      version: main
+    release:
+      packages:
+      - dynmsg
+      - dynmsg_demo
+      - dynmsg_msgs
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/dynamic_message_introspection-release.git
+      version: 1.1.0-1
+    source:
+      type: git
+      url: https://github.com/osrf/dynamic_message_introspection.git
+      version: main
+    status: developed
   dynamixel_hardware:
     doc:
       type: git
@@ -2535,7 +2594,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/dynamixel_sdk-release.git
-      version: 4.0.3-1
+      version: 4.1.0-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/DynamixelSDK.git
@@ -2589,6 +2648,7 @@ repositories:
       - easynav_localizer
       - easynav_maps_manager
       - easynav_planner
+      - easynav_recovery
       - easynav_sensors
       - easynav_support_py
       - easynav_system
@@ -2596,10 +2656,53 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/EasyNavigation/EasyNavigation-release.git
-      version: 0.4.0-1
+      version: 0.5.2-1
     source:
       type: git
       url: https://github.com/EasyNavigation/EasyNavigation.git
+      version: jazzy
+    status: developed
+  easynav_nav2_bridge:
+    doc:
+      type: git
+      url: https://github.com/EasyNavigation/easynav_nav2_bridge.git
+      version: jazzy
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/EasyNavigation/easynav_nav2_bridge-release.git
+      version: 0.5.0-1
+    source:
+      type: git
+      url: https://github.com/EasyNavigation/easynav_nav2_bridge.git
+      version: jazzy
+    status: developed
+  easynav_playgrounds:
+    doc:
+      type: git
+      url: https://github.com/EasyNavigation/easynav_playgrounds.git
+      version: jazzy
+    release:
+      packages:
+      - easynav_playground_kobuki
+      - easynav_playground_kobuki_description
+      - easynav_playground_kobuki_worlds
+      - easynav_playground_omni
+      - easynav_playground_omni_description
+      - easynav_playground_omni_worlds
+      - easynav_playground_summit
+      - easynav_playground_summit_description
+      - easynav_playground_summit_worlds
+      - easynav_playground_tiago
+      - easynav_playground_tiago_description
+      - easynav_playground_tiago_worlds
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/EasyNavigation/easynav_playgrounds-release.git
+      version: 0.5.1-1
+    source:
+      type: git
+      url: https://github.com/EasyNavigation/easynav_playgrounds.git
       version: jazzy
     status: developed
   easynav_plugins:
@@ -2614,8 +2717,9 @@ repositories:
       - easynav_costmap_localizer
       - easynav_costmap_maps_manager
       - easynav_costmap_planner
+      - easynav_diagnostic_recovery
       - easynav_fusion_localizer
-      - easynav_gps_localizer
+      - easynav_mhamcl_localizer
       - easynav_mpc_controller
       - easynav_mppi_controller
       - easynav_navmap_localizer
@@ -2630,11 +2734,12 @@ repositories:
       - easynav_simple_localizer
       - easynav_simple_maps_manager
       - easynav_simple_planner
+      - easynav_simple_recovery
       - easynav_vff_controller
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/EasyNavigation/easynav_plugins-release.git
-      version: 0.4.0-1
+      version: 0.5.1-1
     source:
       type: git
       url: https://github.com/EasyNavigation/easynav_plugins.git
@@ -2665,25 +2770,17 @@ repositories:
       - ecl_concepts
       - ecl_containers
       - ecl_converters
-      - ecl_core
-      - ecl_core_apps
-      - ecl_devices
       - ecl_eigen
       - ecl_exceptions
       - ecl_filesystem
       - ecl_formatters
       - ecl_geometry
-      - ecl_ipc
       - ecl_linear_algebra
       - ecl_manipulators
       - ecl_math
       - ecl_mobile_robot
       - ecl_mpl
-      - ecl_sigslots
       - ecl_statistics
-      - ecl_streams
-      - ecl_threads
-      - ecl_time
       - ecl_type_traits
       - ecl_utilities
       tags:
@@ -2707,10 +2804,7 @@ repositories:
       - ecl_console
       - ecl_converters_lite
       - ecl_errors
-      - ecl_io
-      - ecl_lite
       - ecl_sigslots_lite
-      - ecl_time_lite
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ecl_lite-release.git
@@ -2804,6 +2898,59 @@ repositories:
       url: https://github.com/stack-of-tasks/eiquadprog.git
       version: devel
     status: maintained
+  elite_cs_series_sdk:
+    doc:
+      type: git
+      url: https://github.com/EliteRobots/Elite_Robots_CS_SDK.git
+      version: main
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/EliteRobots/Elite_Robots_CS_SDK-release.git
+      version: 1.5.0-1
+    source:
+      type: git
+      url: https://github.com/EliteRobots/Elite_Robots_CS_SDK.git
+      version: main
+    status: developed
+  elite_robots:
+    doc:
+      type: git
+      url: https://github.com/EliteRobots/Elite_Robots_CS_ROS2_Driver.git
+      version: jazzy
+    release:
+      packages:
+      - elite_robots
+      - elite_robots_calibration
+      - elite_robots_controllers
+      - elite_robots_dashboard_msgs
+      - elite_robots_driver
+      - elite_robots_moveit_config
+      - elite_robots_msgs
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/EliteRobots/Elite_Robots_CS_ROS2_Driver-release.git
+      version: 1.2.0-1
+    source:
+      type: git
+      url: https://github.com/EliteRobots/Elite_Robots_CS_ROS2_Driver.git
+      version: jazzy
+    status: developed
+  elite_robots_description:
+    doc:
+      type: git
+      url: https://github.com/EliteRobots/Elite_Robots_CS_ROS2_Description.git
+      version: jazzy
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/EliteRobots/Elite_Robots_CS_ROS2_Description-release.git
+      version: 1.1.0-1
+    source:
+      type: git
+      url: https://github.com/EliteRobots/Elite_Robots_CS_ROS2_Description.git
+      version: jazzy
+    status: developed
   ess_imu_driver2:
     doc:
       type: git
@@ -2927,7 +3074,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/event_camera_renderer-release.git
-      version: 3.0.0-1
+      version: 3.0.1-1
     source:
       type: git
       url: https://github.com/ros-event-camera/event_camera_renderer.git
@@ -2942,7 +3089,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/event_camera_tools-release.git
-      version: 3.1.4-1
+      version: 3.1.6-1
     source:
       type: git
       url: https://github.com/ros-event-camera/event_camera_tools.git
@@ -3001,6 +3148,22 @@ repositories:
       url: https://github.com/ros2/example_interfaces.git
       version: jazzy
     status: maintained
+  example_robot_descriptions:
+    doc:
+      type: git
+      url: https://github.com/Gepetto/example-robot-descriptions.git
+      version: devel
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/example-robot-descriptions-release.git
+      version: 7.0.0-1
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/gepetto/example-robot-descriptions.git
+      version: devel
+    status: maintained
   examples:
     doc:
       type: git
@@ -3058,7 +3221,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/fastcdr-release.git
-      version: 2.2.8-1
+      version: 2.2.9-1
     source:
       test_commits: false
       test_pull_requests: false
@@ -3075,7 +3238,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/fastdds-release.git
-      version: 2.14.7-1
+      version: 2.14.8-1
     source:
       test_commits: true
       test_pull_requests: false
@@ -3118,7 +3281,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ffmpeg_image_transport-release.git
-      version: 3.0.4-1
+      version: 3.0.5-2
     source:
       type: git
       url: https://github.com/ros-misc-utilities/ffmpeg_image_transport.git
@@ -3209,7 +3372,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/find_object_2d-release.git
-      version: 0.7.1-2
+      version: 0.7.5-1
     source:
       type: git
       url: https://github.com/introlab/find-object.git
@@ -3402,7 +3565,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/foxglove_bridge-release.git
-      version: 3.5.0-1
+      version: 3.7.0-1
     source:
       type: git
       url: https://github.com/foxglove/foxglove-sdk.git
@@ -3514,7 +3677,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/manankharwar/fusioncore-release.git
-      version: 0.4.0-1
+      version: 0.5.1-1
     source:
       type: git
       url: https://github.com/manankharwar/fusioncore.git
@@ -3556,7 +3719,7 @@ repositories:
   generate_parameter_library:
     doc:
       type: git
-      url: https://github.com/PickNikRobotics/generate_parameter_library.git
+      url: https://github.com/ros-tooling/generate_parameter_library.git
       version: humble
     release:
       packages:
@@ -3566,10 +3729,10 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/generate_parameter_library-release.git
-      version: 0.7.6-1
+      version: 0.7.8-1
     source:
       type: git
-      url: https://github.com/PickNikRobotics/generate_parameter_library.git
+      url: https://github.com/ros-tooling/generate_parameter_library.git
       version: humble
     status: developed
   geographic_info:
@@ -3698,10 +3861,11 @@ repositories:
       - gps_tools
       - gps_umd
       - gpsd_client
+      - rqt_gnss_skyview
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gps_umd-release.git
-      version: 3.1.1-1
+      version: 4.1.0-1
     source:
       test_pull_requests: true
       type: git
@@ -3743,6 +3907,15 @@ repositories:
       version: ros2
     status: maintained
   grasp_synergy_adapter:
+    doc:
+      type: git
+      url: https://github.com/shkwon98/grasp_synergy_adapter.git
+      version: main
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/grasp_synergy_adapter-release.git
+      version: 0.1.0-1
     source:
       type: git
       url: https://github.com/shkwon98/grasp_synergy_adapter.git
@@ -3892,7 +4065,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gtsam2mrpt_serial-release.git
-      version: 0.2.0-1
+      version: 0.4.0-1
     source:
       type: git
       url: https://github.com/MRPT/gtsam2mrpt_serial.git
@@ -3907,7 +4080,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gz_cmake_vendor-release.git
-      version: 0.0.12-1
+      version: 0.0.13-1
     source:
       test_pull_requests: true
       type: git
@@ -3971,7 +4144,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gz_gui_vendor-release.git
-      version: 0.0.5-1
+      version: 0.0.6-1
     source:
       type: git
       url: https://github.com/gazebo-release/gz_gui_vendor.git
@@ -4050,7 +4223,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gz_physics_vendor-release.git
-      version: 0.0.9-1
+      version: 0.0.10-1
     source:
       test_pull_requests: true
       type: git
@@ -4082,7 +4255,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gz_rendering_vendor-release.git
-      version: 0.0.7-1
+      version: 0.0.8-1
     source:
       test_pull_requests: true
       type: git
@@ -4116,7 +4289,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gz_sensors_vendor-release.git
-      version: 0.0.6-1
+      version: 0.0.8-1
     source:
       test_pull_requests: true
       type: git
@@ -4132,7 +4305,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gz_sim_vendor-release.git
-      version: 0.0.13-1
+      version: 0.0.14-1
     source:
       test_pull_requests: true
       type: git
@@ -4164,7 +4337,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/gz_transport_vendor-release.git
-      version: 0.0.9-1
+      version: 0.0.11-1
     source:
       test_pull_requests: true
       type: git
@@ -4290,16 +4463,16 @@ repositories:
     doc:
       type: git
       url: https://github.com/ROBOTIS-GIT/hls_lfcd_lds_driver.git
-      version: rolling-devel
+      version: main
     release:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/hls_lfcd_lds_driver-release.git
-      version: 2.1.1-1
+      version: 2.1.2-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/hls_lfcd_lds_driver.git
-      version: rolling-devel
+      version: main
     status: developed
   hpp-fcl:
     doc:
@@ -4497,6 +4670,12 @@ repositories:
       type: git
       url: https://github.com/ignitionrobotics/ign-rviz.git
       version: main
+    status: developed
+  igo_nav2_controller:
+    source:
+      type: git
+      url: https://github.com/Doribelove/IGO_planner.git
+      version: ros2-jazzy
     status: developed
   image_common:
     doc:
@@ -4790,6 +4969,49 @@ repositories:
       url: https://github.com/jrl-umi3218/jrl-cmakemodules.git
       version: master
     status: developed
+  jsk_3rdparty:
+    release:
+      packages:
+      - chaplus_ros
+      - emotion_analyzer
+      - gdrive_ros
+      - google_chat_ros
+      - influxdb_store
+      - jsk_power_switching_tools
+      - nfc_ros
+      - respeaker_ros
+      - ros_speech_recognition
+      - rospatlite
+      - rosping
+      - sesame_ros
+      - switchbot_ros
+      - zdepth
+      - zdepth_image_transport
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/tork-a/jsk_3rdparty-release.git
+      version: 3.0.2-2
+    source:
+      type: git
+      url: https://github.com/jsk-ros-pkg/jsk_3rdparty.git
+      version: master
+    status: developed
+  jsk_common:
+    release:
+      packages:
+      - audio_video_recorder
+      - dynamic_tf_publisher
+      - image_view2
+      - jsk_common
+      - jsk_data
+      - jsk_ros1_ros2_compat
+      - jsk_rosbag_tools
+      - jsk_tools
+      - jsk_topic_tools
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/tork-a/jsk_common-release.git
+      version: 3.0.6-1
   jsk_common_msgs:
     doc:
       type: git
@@ -4812,6 +5034,51 @@ repositories:
       type: git
       url: https://github.com/jsk-ros-pkg/jsk_common_msgs.git
       version: master
+    status: developed
+  jsk_recognition:
+    release:
+      packages:
+      - jsk_recognition_msgs
+      - jsk_recognition_utils
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/tork-a/jsk_recognition-release.git
+      version: 2.0.1-1
+    source:
+      type: git
+      url: https://github.com/jsk-ros-pkg/jsk_recognition.git
+      version: master
+    status: developed
+  jsk_visualization:
+    release:
+      packages:
+      - jsk_interactive_marker
+      - jsk_rqt_plugins
+      - jsk_rviz_plugins
+      - jsk_visualization
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/tork-a/jsk_visualization-release.git
+      version: 3.0.2-1
+    source:
+      type: git
+      url: https://github.com/jsk-ros-pkg/jsk_visualization.git
+      version: master
+    status: developed
+  kairos:
+    doc:
+      type: git
+      url: https://github.com/PlanSys2/kairos.git
+      version: main
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/PlanSys2/kairos-release.git
+      version: 1.0.6-1
+    source:
+      type: git
+      url: https://github.com/PlanSys2/kairos.git
+      version: main
     status: developed
   kdl_parser:
     doc:
@@ -4869,7 +5136,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/kinematics_interface-release.git
-      version: 1.7.1-1
+      version: 1.7.2-2
     source:
       type: git
       url: https://github.com/ros-controls/kinematics_interface.git
@@ -4880,11 +5147,6 @@ repositories:
       type: git
       url: https://github.com/kobuki-base/kobuki_core.git
       version: release/1.4.x
-    release:
-      tags:
-        release: release/jazzy/{package}/{version}
-      url: https://github.com/ros2-gbp/kobuki_core-release.git
-      version: 1.4.0-4
     source:
       test_pull_requests: true
       type: git
@@ -4935,13 +5197,13 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/kompass-release.git
-      version: 0.6.0-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/automatika-robotics/kompass.git
       version: main
     status: developed
-  kuka_drivers:
+  kroshu_drivers:
     doc:
       type: git
       url: https://github.com/kroshu/kuka_drivers.git
@@ -4971,7 +5233,7 @@ repositories:
       url: https://github.com/kroshu/kuka_drivers.git
       version: master
     status: developed
-  kuka_external_control_sdk:
+  kroshu_external_control_sdk:
     doc:
       type: git
       url: https://github.com/kroshu/kuka-external-control-sdk.git
@@ -4989,10 +5251,30 @@ repositories:
       url: https://github.com/kroshu/kuka-external-control-sdk.git
       version: master
     status: developed
+  kuka_drivers:
+    doc:
+      type: git
+      url: https://github.com/kuka-ros/kuka_drivers.git
+      version: master
+    source:
+      type: git
+      url: https://github.com/kuka-ros/kuka_drivers.git
+      version: master
+    status: developed
+  kuka_external_control_sdk:
+    doc:
+      type: git
+      url: https://github.com/kuka-ros/kuka_external_control_sdk.git
+      version: master
+    source:
+      type: git
+      url: https://github.com/kuka-ros/kuka_external_control_sdk.git
+      version: master
+    status: developed
   kuka_robot_descriptions:
     doc:
       type: git
-      url: https://github.com/kroshu/kuka_robot_descriptions.git
+      url: https://github.com/kuka-ros/kuka_robot_descriptions.git
       version: master
     release:
       packages:
@@ -5017,7 +5299,7 @@ repositories:
       version: 2.0.2-1
     source:
       type: git
-      url: https://github.com/kroshu/kuka_robot_descriptions.git
+      url: https://github.com/kuka-ros/kuka_robot_descriptions.git
       version: master
     status: developed
   lanelet2:
@@ -5132,7 +5414,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/launch-release.git
-      version: 3.4.12-1
+      version: 3.4.13-1
     source:
       test_pull_requests: true
       type: git
@@ -5209,7 +5491,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ld08_driver-release.git
-      version: 1.1.4-1
+      version: 1.1.5-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/ld08_driver.git
@@ -5373,7 +5655,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/libcaer_driver-release.git
-      version: 1.5.6-1
+      version: 1.5.7-1
     source:
       type: git
       url: https://github.com/ros-event-camera/libcaer_driver.git
@@ -5397,16 +5679,16 @@ repositories:
   libcamera:
     doc:
       type: git
-      url: https://git.libcamera.org/libcamera/libcamera.git
+      url: https://gitlab.freedesktop.org/camera/libcamera.git
       version: v0.3.1
     release:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/libcamera-release.git
-      version: 0.7.2-1
+      version: 0.8.0-1
     source:
       type: git
-      url: https://git.libcamera.org/libcamera/libcamera.git
+      url: https://gitlab.freedesktop.org/camera/libcamera.git
       version: master
     status: maintained
   libg2o:
@@ -5455,7 +5737,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/librealsense2-release.git
-      version: 2.58.4-1
+      version: 2.59.2-1
     source:
       type: git
       url: https://github.com/IntelRealSense/librealsense.git
@@ -5519,7 +5801,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/linear-feedback-controller-release.git
-      version: 4.0.1-1
+      version: 4.1.0-1
     source:
       test_commits: false
       type: git
@@ -5592,7 +5874,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/localization_msgs_tools-release.git
-      version: 1.0.1-2
+      version: 1.0.2-1
     source:
       type: git
       url: https://github.com/oKermorgant/localization_msgs_tools.git
@@ -5637,7 +5919,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/lvr2-release.git
-      version: 25.2.2-1
+      version: 26.0.0-1
     source:
       type: git
       url: https://github.com/uos/lvr2.git
@@ -5652,7 +5934,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/magic_enum-release.git
-      version: 0.9.8-1
+      version: 0.9.8-2
     source:
       type: git
       url: https://github.com/Neargye/magic_enum.git
@@ -5691,7 +5973,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mapviz-release.git
-      version: 4.1.0-1
+      version: 4.3.0-1
     source:
       test_pull_requests: true
       type: git
@@ -5793,7 +6075,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mavlink-gbp-release.git
-      version: 2026.9.9-1
+      version: 2026.11.11-1
     source:
       type: git
       url: https://github.com/mavlink/mavlink-gbp-release.git
@@ -5814,7 +6096,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mavros-release.git
-      version: 2.15.1-1
+      version: 2.17.0-1
     source:
       type: git
       url: https://github.com/mavlink/mavros.git
@@ -5850,7 +6132,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_message_filters-release.git
-      version: 4.11.17-1
+      version: 4.11.18-1
     source:
       test_pull_requests: true
       type: git
@@ -5866,7 +6148,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/message_tf_frame_transformer-release.git
-      version: 1.1.3-2
+      version: 1.2.0-2
     source:
       type: git
       url: https://github.com/ika-rwth-aachen/message_tf_frame_transformer.git
@@ -5940,7 +6222,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/microstrain_inertial-release.git
-      version: 4.9.0-1
+      version: 4.10.1-1
     source:
       test_pull_requests: true
       type: git
@@ -5973,6 +6255,17 @@ repositories:
       url: https://github.com/DFKI-NI/mir_robot.git
       version: rolling
     status: developed
+  miti_sdk:
+    doc:
+      type: git
+      url: https://github.com/hiran-t/MITI-sdk.git
+      version: main
+    source:
+      test_pull_requests: true
+      type: git
+      url: https://github.com/hiran-t/MITI-sdk.git
+      version: main
+    status: developed
   mobile_robot_simulator:
     doc:
       type: git
@@ -5988,20 +6281,128 @@ repositories:
       url: https://github.com/nobleo/mobile_robot_simulator.git
       version: main
     status: maintained
+  mocap4r2:
+    doc:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2.git
+      version: rolling
+    release:
+      packages:
+      - mocap4r2_control
+      - mocap4r2_gt_tools
+      - mocap4r2_marker_viz
+      - mocap4r2_motion_tools
+      - mocap4r2_robot_gt
+      - mocap4r2_sim_driver
+      - mocap4r2_tools
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2-release.git
+      version: 2.0.0-1
+    source:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2.git
+      version: rolling
+    status: developed
+  mocap4r2_interfaces:
+    doc:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_interfaces.git
+      version: rolling
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_interfaces-release.git
+      version: 2.0.0-1
+    source:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_interfaces.git
+      version: rolling
+    status: developed
   mocap4r2_msgs:
     doc:
       type: git
-      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_msgs.git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_interfaces.git
       version: jazzy
     release:
       tags:
         release: release/jazzy/{package}/{version}
-      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_msgs-release.git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_interfaces-release.git
       version: 0.1.0-1
     source:
       type: git
-      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_msgs.git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4r2_interfaces.git
       version: jazzy
+    status: end-of-life
+    status_description: Replaced by mocap4r2_interfaces
+  mocap4ros2_gazebo:
+    doc:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_gazebo.git
+      version: rolling
+    release:
+      packages:
+      - mocap4r2_gz_demos
+      - mocap4r2_gz_plugin
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_gazebo-release.git
+      version: 2.0.1-1
+    source:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_gazebo.git
+      version: rolling
+    status: developed
+  mocap4ros2_optitrack:
+    doc:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_optitrack.git
+      version: rolling
+    release:
+      packages:
+      - mocap4r2_optitrack_driver
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_optitrack-release.git
+      version: 2.0.0-1
+    source:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_optitrack.git
+      version: rolling
+    status: developed
+  mocap4ros2_qualisys:
+    doc:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_qualisys.git
+      version: rolling
+    release:
+      packages:
+      - mocap4r2_qualisys_driver
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_qualisys-release.git
+      version: 2.0.0-1
+    source:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_qualisys.git
+      version: rolling
+    status: developed
+  mocap4ros2_vicon:
+    doc:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_vicon.git
+      version: rolling
+    release:
+      packages:
+      - mocap4r2_vicon_driver
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_vicon-release.git
+      version: 2.0.0-1
+    source:
+      type: git
+      url: https://github.com/MOCAP4ROS2-Project/mocap4ros2_vicon.git
+      version: rolling
     status: developed
   mocap_optitrack:
     doc:
@@ -6045,7 +6446,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola-release.git
-      version: 3.2.1-1
+      version: 3.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola.git
@@ -6068,7 +6469,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_academic_datasets-release.git
-      version: 3.0.0-2
+      version: 3.1.1-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_academic_datasets.git
@@ -6083,7 +6484,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_common-release.git
-      version: 0.6.1-1
+      version: 0.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_common.git
@@ -6113,7 +6514,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_imu_preintegration-release.git
-      version: 2.0.0-1
+      version: 3.1.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_imu_preintegration.git
@@ -6128,7 +6529,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_input_ouster-release.git
-      version: 0.1.0-1
+      version: 0.2.1-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_input_ouster.git
@@ -6143,7 +6544,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_input_rosbag1-release.git
-      version: 0.4.0-1
+      version: 0.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_input_rosbag1.git
@@ -6158,10 +6559,25 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_lidar_odometry-release.git
-      version: 3.2.0-1
+      version: 3.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_lidar_odometry.git
+      version: develop
+    status: developed
+  mola_mapper:
+    doc:
+      type: git
+      url: https://github.com/MOLAorg/mola_mapper.git
+      version: develop
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/mola_mapper-release.git
+      version: 0.2.0-1
+    source:
+      type: git
+      url: https://github.com/MOLAorg/mola_mapper.git
       version: develop
     status: developed
   mola_sm_loop_closure:
@@ -6173,7 +6589,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_sm_loop_closure-release.git
-      version: 1.2.2-1
+      version: 1.5.2-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_sm_loop_closure.git
@@ -6194,7 +6610,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_state_estimation-release.git
-      version: 2.4.2-1
+      version: 3.5.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_state_estimation.git
@@ -6209,7 +6625,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mola_test_datasets-release.git
-      version: 0.5.0-1
+      version: 0.6.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_test_datasets.git
@@ -6401,7 +6817,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mp2p_icp-release.git
-      version: 2.14.1-1
+      version: 3.3.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mp2p_icp.git
@@ -6434,7 +6850,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mqtt_client-release.git
-      version: 2.5.0-1
+      version: 2.5.2-1
     source:
       type: git
       url: https://github.com/ika-rwth-aachen/mqtt_client.git
@@ -6464,6 +6880,7 @@ repositories:
       - mrpt_hwdrivers
       - mrpt_img
       - mrpt_imgui
+      - mrpt_imgui_vendor
       - mrpt_io
       - mrpt_kinematics
       - mrpt_libapps_cli
@@ -6486,7 +6903,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt3-release.git
-      version: 3.2.0-1
+      version: 3.8.0-1
     source:
       type: git
       url: https://github.com/MRPT/mrpt.git
@@ -6522,11 +6939,12 @@ repositories:
       - mrpt_pointcloud_pipeline
       - mrpt_reactivenav2d
       - mrpt_tps_astar_planner
+      - mrpt_trajectory_follower
       - mrpt_tutorials
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_navigation-release.git
-      version: 2.5.0-1
+      version: 2.9.0-1
     source:
       type: git
       url: https://github.com/mrpt-ros-pkg/mrpt_navigation.git
@@ -6538,10 +6956,14 @@ repositories:
       url: https://github.com/MRPT/mrpt_path_planning.git
       version: develop
     release:
+      packages:
+      - mrpt_path_planning
+      - mrpt_path_planning_apps
+      - mrpt_path_planning_core
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_path_planning-release.git
-      version: 1.0.1-1
+      version: 2.1.0-1
     source:
       type: git
       url: https://github.com/MRPT/mrpt_path_planning.git
@@ -6585,11 +7007,12 @@ repositories:
     release:
       packages:
       - mrpt_libros_bridge
+      - rawlog2rosbag
       - rosbag2rawlog
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_ros_bridge-release.git
-      version: 4.0.0-1
+      version: 4.3.0-1
     source:
       type: git
       url: https://github.com/MRPT/mrpt_ros_bridge.git
@@ -6613,7 +7036,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_sensors-release.git
-      version: 0.3.0-1
+      version: 0.5.0-1
     source:
       type: git
       url: https://github.com/mrpt-ros-pkg/mrpt_sensors.git
@@ -6649,7 +7072,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mujoco_ros2_control-release.git
-      version: 0.1.2-1
+      version: 0.1.4-1
     source:
       type: git
       url: https://github.com/ros-controls/mujoco_ros2_control.git
@@ -6664,7 +7087,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mujoco_vendor-release.git
-      version: 0.1.0-1
+      version: 0.1.2-1
     source:
       type: git
       url: https://github.com/pal-robotics/mujoco_vendor.git
@@ -6698,7 +7121,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/mvsim-release.git
-      version: 1.4.0-1
+      version: 2.3.0-1
     source:
       type: git
       url: https://github.com/MRPT/mvsim.git
@@ -6729,7 +7152,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/nanoflann-release.git
-      version: 1.12.1-1
+      version: 2.0.2-1
     source:
       type: git
       url: https://github.com/jlblancoc/nanoflann.git
@@ -6921,7 +7344,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/SteveMacenski/navigation2-release.git
-      version: 1.3.13-1
+      version: 1.3.14-1
     source:
       type: git
       url: https://github.com/ros-planning/navigation2.git
@@ -7001,7 +7424,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/nebula-release.git
-      version: 1.2.0-1
+      version: 1.5.0-1
     source:
       type: git
       url: https://github.com/tier4/nebula.git
@@ -7028,7 +7451,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/network_bridge-release.git
-      version: 3.0.0-1
+      version: 3.1.0-1
     source:
       type: git
       url: https://github.com/brow1633/network_bridge.git
@@ -7181,7 +7604,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/novatel_gps_driver-release.git
-      version: 4.3.1-1
+      version: 5.1.0-1
     source:
       type: git
       url: https://github.com/swri-robotics/novatel_gps_driver.git
@@ -7349,7 +7772,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/odom_to_tf_ros2-release.git
-      version: 1.0.8-1
+      version: 1.1.1-1
     source:
       type: git
       url: https://github.com/gstavrinos/odom_to_tf_ros2.git
@@ -7393,7 +7816,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/off_highway_sensor_drivers-release.git
-      version: 1.3.0-1
+      version: 1.4.0-1
     source:
       type: git
       url: https://github.com/bosch-engineering/off_highway_sensor_drivers.git
@@ -7416,6 +7839,23 @@ repositories:
       url: https://github.com/olive-robotics/olive-ros2-interfaces.git
       version: jazzy
     status: maintained
+  olive-openrmf-fleet-adapter:
+    doc:
+      type: git
+      url: https://github.com/olive-robotics/olive-openrmf-fleet-adapter.git
+      version: jazzy
+    release:
+      packages:
+      - olive_openrmf_fleet_adapter
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/olive-robotics/olive-openrmf-fleet-adapter-release.git
+      version: 0.0.2-1
+    source:
+      type: git
+      url: https://github.com/olive-robotics/olive-openrmf-fleet-adapter.git
+      version: jazzy
+    status: developed
   ompl:
     doc:
       type: git
@@ -7436,7 +7876,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/onnxruntime_vendor-release.git
-      version: 0.1.0-2
+      version: 0.1.1-1
     source:
       type: git
       url: https://github.com/ros-controls/onnxruntime_vendor.git
@@ -7488,6 +7928,12 @@ repositories:
       url: https://github.com/chrisib/open_sound_control_ros.git
       version: jazzy
     status: developed
+  opencv_apps:
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros-perception/opencv_apps-release.git
+      version: 3.1.0-1
   openeb_vendor:
     doc:
       type: git
@@ -7551,7 +7997,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/orbbec_camera_v2-release.git
-      version: 2.9.3-2
+      version: 2.10.7-1
     source:
       type: git
       url: https://github.com/orbbec/OrbbecSDK_ROS2.git
@@ -7586,6 +8032,12 @@ repositories:
       type: git
       url: https://github.com/Fields2Cover/ortools_vendor.git
       version: main
+  oscp_ros2_driver:
+    source:
+      type: git
+      url: https://github.com/OSCPS/oscp_ros2_driver.git
+      version: jazzy
+    status: maintained
   osqp_eigen:
     source:
       type: git
@@ -7772,7 +8224,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/perception_pcl-release.git
-      version: 2.6.5-1
+      version: 2.6.6-1
     source:
       test_pull_requests: true
       type: git
@@ -7972,8 +8424,8 @@ repositories:
   plotjuggler:
     doc:
       type: git
-      url: https://github.com/facontidavide/PlotJuggler.git
-      version: main
+      url: https://github.com/PlotJuggler/PlotJuggler.git
+      version: main-3.x
     release:
       tags:
         release: release/jazzy/{package}/{version}
@@ -7981,8 +8433,8 @@ repositories:
       version: 3.17.2-1
     source:
       type: git
-      url: https://github.com/facontidavide/PlotJuggler.git
-      version: main
+      url: https://github.com/PlotJuggler/PlotJuggler.git
+      version: main-3.x
     status: developed
   plotjuggler_msgs:
     doc:
@@ -8060,7 +8512,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/point_cloud_transport-release.git
-      version: 4.0.9-1
+      version: 4.0.10-1
     source:
       test_pull_requests: true
       type: git
@@ -8151,6 +8603,16 @@ repositories:
       url: https://github.com/li9i/pointcloud-to-ply.git
       version: jazzy-devel
     status: maintained
+  polka:
+    doc:
+      type: git
+      url: https://github.com/Pana1v/polka.git
+      version: jazzy
+    source:
+      type: git
+      url: https://github.com/Pana1v/polka.git
+      version: jazzy
+    status: developed
   polygon_ros:
     doc:
       type: git
@@ -8181,7 +8643,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/popf-release.git
-      version: 0.1.0-1
+      version: 1.0.1-1
     source:
       type: git
       url: https://github.com/fmrico/popf.git
@@ -8196,7 +8658,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/pose_cov_ops-release.git
-      version: 0.4.0-1
+      version: 0.5.0-1
     source:
       type: git
       url: https://github.com/mrpt-ros-pkg/pose_cov_ops.git
@@ -8271,7 +8733,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/proxsuite-release.git
-      version: 0.7.3-1
+      version: 0.8.3-1
     source:
       test_commits: false
       type: git
@@ -8289,7 +8751,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/clearpath-gbp/ptz_action_server-release.git
-      version: 2.0.3-1
+      version: 2.0.4-1
     source:
       type: git
       url: https://github.com/clearpathrobotics/ptz_action_server.git
@@ -8467,7 +8929,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/pymoveit2-release.git
-      version: 5.0.0-2
+      version: 5.1.0-1
     source:
       type: git
       url: https://github.com/AndrejOrsula/pymoveit2.git
@@ -8522,6 +8984,11 @@ repositories:
       url: https://github.com/ros-visualization/python_qt_binding.git
       version: jazzy
     status: maintained
+  qerra_core:
+    source:
+      type: git
+      url: https://github.com/marunigno-ship-it/QERRA-v2-classical.git
+      version: main
   qml6_ros2_plugin:
     doc:
       type: git
@@ -8531,7 +8998,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/qml6_ros2_plugin-release.git
-      version: 1.26.41-1
+      version: 1.26.120-1
     source:
       type: git
       url: https://github.com/StefanFabian/qml6_ros2_plugin.git
@@ -8546,7 +9013,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/qml_ros2_plugin-release.git
-      version: 2.26.30-1
+      version: 2.26.120-1
     source:
       type: git
       url: https://github.com/StefanFabian/qml_ros2_plugin.git
@@ -8667,13 +9134,25 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/raph_common-release.git
-      version: 1.1.0-1
+      version: 1.2.0-1
     source:
       type: git
       url: https://github.com/RaphRover/raph_common.git
       version: main
     status: maintained
   raph_desktop:
+    doc:
+      type: git
+      url: https://github.com/RaphRover/raph_desktop.git
+      version: main
+    release:
+      packages:
+      - raph_desktop
+      - raph_viz
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/raph_desktop-release.git
+      version: 1.0.0-1
     source:
       type: git
       url: https://github.com/RaphRover/raph_desktop.git
@@ -8693,7 +9172,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/raph_robot-release.git
-      version: 1.1.2-1
+      version: 1.2.2-1
     source:
       type: git
       url: https://github.com/RaphRover/raph_robot.git
@@ -8847,7 +9326,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rc_genicam_driver_ros2-release.git
-      version: 0.4.0-1
+      version: 0.4.2-1
     source:
       test_pull_requests: true
       type: git
@@ -8866,7 +9345,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rc_reason_clients-release.git
-      version: 0.5.0-1
+      version: 0.6.1-1
     source:
       test_pull_requests: true
       type: git
@@ -8889,6 +9368,30 @@ repositories:
       url: https://github.com/roboception/rcdiscover.git
       version: master
     status: developed
+  rcf_ros2:
+    doc:
+      type: git
+      url: https://github.com/robot-control-frame/rcf_ros2.git
+      version: main
+    release:
+      packages:
+      - rcf
+      - rcf_common
+      - rcf_fake_driver
+      - rcf_hardware_interface
+      - rcf_joint_limits_interface
+      - rcf_standard_driver_interface
+      - rcf_standard_hardware
+      - rcf_transmission_interface
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/robot-control-frame/rcf_ros2-release.git
+      version: 0.0.3-1
+    source:
+      type: git
+      url: https://github.com/robot-control-frame/rcf_ros2.git
+      version: main
+    status: developed
   rcl:
     doc:
       type: git
@@ -8903,7 +9406,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rcl-release.git
-      version: 9.2.11-1
+      version: 9.2.12-1
     source:
       test_pull_requests: true
       type: git
@@ -9009,7 +9512,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rclcpp-release.git
-      version: 28.1.22-1
+      version: 28.1.24-1
     source:
       test_pull_requests: true
       type: git
@@ -9025,7 +9528,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/Ozuba/rclgd-release.git
-      version: 2.1.0-3
+      version: 3.0.0-1
   rclpy:
     doc:
       type: git
@@ -9035,7 +9538,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rclpy-release.git
-      version: 7.1.12-1
+      version: 7.1.13-1
     source:
       test_pull_requests: true
       type: git
@@ -9102,7 +9605,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rcutils-release.git
-      version: 6.7.6-1
+      version: 6.7.7-1
     source:
       test_pull_requests: true
       type: git
@@ -9144,7 +9647,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/realsense-ros-release.git
-      version: 4.58.4-1
+      version: 4.59.2-1
     source:
       test_pull_requests: false
       type: git
@@ -9179,11 +9682,26 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/realtime_tools-release.git
-      version: 3.12.0-1
+      version: 3.15.0-1
     source:
       type: git
       url: https://github.com/ros-controls/realtime_tools.git
       version: jazzy
+    status: maintained
+  reduct_bridge:
+    doc:
+      type: git
+      url: https://github.com/reductstore/reduct-bridge.git
+      version: main
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/reduct_bridge-release.git
+      version: 0.5.6-1
+    source:
+      type: git
+      url: https://github.com/reductstore/reduct-bridge.git
+      version: main
     status: maintained
   reductstore_agent:
     doc:
@@ -9255,10 +9773,25 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rko_lio-release.git
-      version: 0.4.0-1
+      version: 0.4.2-1
     source:
       type: git
       url: https://github.com/PRBonn/rko_lio.git
+      version: master
+    status: developed
+  rko_slam:
+    doc:
+      type: git
+      url: https://github.com/PRBonn/rko_slam.git
+      version: master
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/rko_slam-release.git
+      version: 0.0.7-1
+    source:
+      type: git
+      url: https://github.com/PRBonn/rko_slam.git
       version: master
     status: developed
   rmf_api_msgs:
@@ -9320,7 +9853,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_demos-release.git
-      version: 2.3.0-1
+      version: 2.4.1-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_demos.git
@@ -9370,7 +9903,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_ros2-release.git
-      version: 2.7.2-1
+      version: 2.7.3-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_ros2.git
@@ -9389,7 +9922,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_simulation-release.git
-      version: 2.3.3-1
+      version: 2.3.4-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_simulation.git
@@ -9407,7 +9940,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_task-release.git
-      version: 2.5.1-1
+      version: 2.5.2-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_task.git
@@ -9445,7 +9978,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmf_traffic_editor-release.git
-      version: 1.9.2-1
+      version: 1.9.4-1
     source:
       type: git
       url: https://github.com/open-rmf/rmf_traffic_editor.git
@@ -9554,7 +10087,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_connextdds-release.git
-      version: 0.22.3-1
+      version: 0.22.4-1
     source:
       type: git
       url: https://github.com/ros2/rmw_connextdds.git
@@ -9622,7 +10155,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_fastrtps-release.git
-      version: 8.4.4-1
+      version: 8.4.6-1
     source:
       test_pull_requests: true
       type: git
@@ -9656,7 +10189,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_implementation-release.git
-      version: 2.15.6-1
+      version: 2.15.8-1
     source:
       test_pull_requests: true
       type: git
@@ -9675,11 +10208,26 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_int2dds-release.git
-      version: 0.1.5-1
+      version: 1.0.1-1
     source:
       type: git
       url: https://github.com/IntellectusCorp/rmw_int2dds.git
       version: jazzy
+    status: developed
+  rmw_unix_socket_cpp:
+    doc:
+      type: git
+      url: https://github.com/benaliabderrahmane/rmw_unix_socket_cpp.git
+      version: main
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/rmw_unix_socket_cpp-release.git
+      version: 0.6.0-1
+    source:
+      type: git
+      url: https://github.com/benaliabderrahmane/rmw_unix_socket_cpp.git
+      version: main
     status: developed
   rmw_zenoh:
     doc:
@@ -9694,7 +10242,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_zenoh-release.git
-      version: 0.2.11-1
+      version: 0.2.13-1
     source:
       type: git
       url: https://github.com/ros2/rmw_zenoh.git
@@ -9726,7 +10274,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/roboplan-release.git
-      version: 0.7.0-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/open-planning/roboplan.git
@@ -9747,7 +10295,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/roboplan_ros-release.git
-      version: 0.7.0-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/open-planning/roboplan-ros.git
@@ -9786,7 +10334,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/robot_localization-release.git
-      version: 3.8.3-1
+      version: 3.8.4-1
     source:
       test_pull_requests: true
       type: git
@@ -9829,6 +10377,11 @@ repositories:
       type: git
       url: https://github.com/ROBOTIS-GIT/robotis_interfaces.git
       version: jazzy
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/robotis_interfaces-release.git
+      version: 1.3.0-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/robotis_interfaces.git
@@ -9839,7 +10392,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/robotraconteur-release.git
-      version: 1.2.8-1
+      version: 1.3.2-1
     source:
       type: git
       url: https://github.com/robotraconteur/robotraconteur.git
@@ -9850,7 +10403,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/robotraconteur_companion-release.git
-      version: 0.4.3-2
+      version: 0.4.4-1
     source:
       type: git
       url: https://github.com/robotraconteur/robotraconteur_companion.git
@@ -9866,7 +10419,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/robstride_ros2-release.git
-      version: 0.2.0-1
+      version: 0.3.0-1
     source:
       type: git
       url: https://github.com/s2015-turtle/robstride_ros2.git
@@ -9948,7 +10501,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_control-release.git
-      version: 4.48.1-1
+      version: 4.50.0-1
     source:
       type: git
       url: https://github.com/ros-controls/ros2_control.git
@@ -10011,7 +10564,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_controllers-release.git
-      version: 4.42.1-1
+      version: 4.43.1-1
     source:
       type: git
       url: https://github.com/ros-controls/ros2_controllers.git
@@ -10020,8 +10573,8 @@ repositories:
   ros2_eventdispatch:
     doc:
       type: git
-      url: https://github.com/cyan-at/ros2_eventdispatch.git
-      version: 0.2.25
+      url: https://github.com/pontlabsai/ros2_eventdispatch.git
+      version: 0.3.2
     release:
       packages:
       - eventdispatch_python
@@ -10030,10 +10583,10 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_eventdispatch-release.git
-      version: 0.2.29-1
+      version: 0.3.2-1
     source:
       type: git
-      url: https://github.com/cyan-at/ros2_eventdispatch.git
+      url: https://github.com/pontlabsai/ros2_eventdispatch.git
       version: main
     status: developed
   ros2_fmt_logger:
@@ -10100,6 +10653,7 @@ repositories:
       - ros2_medkit_beacon_common
       - ros2_medkit_cmake
       - ros2_medkit_diagnostic_bridge
+      - ros2_medkit_fault_detection
       - ros2_medkit_fault_manager
       - ros2_medkit_fault_reporter
       - ros2_medkit_gateway
@@ -10115,8 +10669,9 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_medkit-release.git
-      version: 0.6.0-1
+      version: 0.7.2-1
     source:
+      test_commits: false
       type: git
       url: https://github.com/selfpatch/ros2_medkit.git
       version: main
@@ -10139,11 +10694,13 @@ repositories:
       version: jazzy-devel
     release:
       packages:
+      - plansys2
       - plansys2_bringup
       - plansys2_bt_actions
       - plansys2_core
       - plansys2_domain_expert
       - plansys2_executor
+      - plansys2_kairos_plan_solver
       - plansys2_lifecycle_manager
       - plansys2_msgs
       - plansys2_pddl_parser
@@ -10152,12 +10709,12 @@ repositories:
       - plansys2_problem_expert
       - plansys2_support_py
       - plansys2_terminal
-      - plansys2_tests
       - plansys2_tools
+      - plansys2_tui_cli
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_planning_system-release.git
-      version: 2.0.18-1
+      version: 4.0.0-1
     source:
       type: git
       url: https://github.com/PlanSys2/ros2_planning_system.git
@@ -10171,8 +10728,8 @@ repositories:
     release:
       tags:
         release: release/jazzy/{package}/{version}
-      url: https://github.com/TanayK07/ros2_pulse-release.git
-      version: 0.5.0-1
+      url: https://github.com/ros2-gbp/ros2_pulse-release.git
+      version: 0.9.3-1
     source:
       type: git
       url: https://github.com/TanayK07/ros2_pulse.git
@@ -10196,6 +10753,19 @@ repositories:
       url: https://github.com/PickNikRobotics/ros2_robotiq_gripper.git
       version: main
     status: maintained
+  ros2_shadow:
+    doc:
+      type: git
+      url: https://github.com/catplotlib/ros2_shadow.git
+      version: main
+    release:
+      packages:
+      - ros2_shadow
+      - ros2_shadow_demos
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/catplotlib/ros2_shadow-release.git
+      version: 0.1.0-1
   ros2_snapshot:
     doc:
       type: git
@@ -10246,7 +10816,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_tracing-release.git
-      version: 8.2.6-1
+      version: 8.2.7-1
     source:
       test_pull_requests: true
       type: git
@@ -10270,11 +10840,15 @@ repositories:
       version: rolling
     status: developed
   ros2ai:
+    doc:
+      type: git
+      url: https://github.com/fujitatomoya/ros2ai.git
+      version: rolling
     release:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2ai-release.git
-      version: 0.1.3-4
+      version: 1.0.0-1
     source:
       type: git
       url: https://github.com/fujitatomoya/ros2ai.git
@@ -10305,7 +10879,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros2cli-release.git
-      version: 0.32.12-1
+      version: 0.32.14-1
     source:
       test_pull_requests: true
       type: git
@@ -10359,7 +10933,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros_babel_fish-release.git
-      version: 2.26.40-1
+      version: 2.26.110-1
     source:
       type: git
       url: https://github.com/LOEWE-emergenCITY/ros2_babel_fish.git
@@ -10438,7 +11012,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ros_ign-release.git
-      version: 1.0.24-1
+      version: 1.0.25-1
     source:
       test_pull_requests: true
       type: git
@@ -10630,7 +11204,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rosbag_timing_inspector-release.git
-      version: 1.0.1-1
+      version: 1.1.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/rosbag_timing_inspector.git
@@ -10694,7 +11268,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rosbridge_suite-release.git
-      version: 2.7.1-1
+      version: 2.8.0-1
     source:
       test_pull_requests: true
       type: git
@@ -10724,7 +11298,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl-release.git
-      version: 4.6.9-1
+      version: 4.6.11-1
     source:
       test_pull_requests: true
       type: git
@@ -10846,7 +11420,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rosidl_runtime_py-release.git
-      version: 0.13.2-1
+      version: 0.13.3-1
     source:
       test_pull_requests: true
       type: git
@@ -10994,7 +11568,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rplidar_driver-release.git
-      version: 1.4.1-1
+      version: 1.4.2-1
     source:
       type: git
       url: https://github.com/frozenreboot/rplidar_driver.git
@@ -11262,6 +11836,17 @@ repositories:
       url: https://github.com/ros-visualization/rqt_msg.git
       version: jazzy
     status: maintained
+  rqt_multiplot:
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/ros2-gbp/rqt_multiplot_plugin-release.git
+      version: 0.1.0-2
+    source:
+      type: git
+      url: https://github.com/samuelba/rqt_multiplot_plugin.git
+      version: main
+    status: developed
   rqt_plot:
     doc:
       type: git
@@ -11547,7 +12132,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rtabmap-release.git
-      version: 0.23.7-1
+      version: 0.23.14-1
     source:
       type: git
       url: https://github.com/introlab/rtabmap.git
@@ -11577,7 +12162,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/introlab/rtabmap_ros-release.git
-      version: 0.23.7-1
+      version: 0.23.13-1
     source:
       type: git
       url: https://github.com/introlab/rtabmap_ros.git
@@ -11607,7 +12192,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rtest-release.git
-      version: 0.2.4-1
+      version: 0.2.5-1
     source:
       type: git
       url: https://github.com/Beam-and-Spyrosoft/rtest.git
@@ -11658,7 +12243,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rviz-release.git
-      version: 14.1.24-1
+      version: 14.1.25-1
     source:
       test_pull_requests: true
       type: git
@@ -11692,7 +12277,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/rviz_satellite-release.git
-      version: 4.3.1-1
+      version: 4.4.1-1
     source:
       type: git
       url: https://github.com/nobleo/rviz_satellite.git
@@ -11789,11 +12374,11 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/scenario_execution-release.git
-      version: 1.4.0-1
+      version: 1.9.0-1
     source:
       type: git
-      url: https://github.com/IntelLabs/scenario_execution.git
-      version: jazzy
+      url: https://github.com/cps-test-lab/scenario-execution.git
+      version: main
     status: developed
   sdformat_urdf:
     doc:
@@ -11839,7 +12424,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/septentrio_gnss_driver_ros2-release.git
-      version: 1.4.8-2
+      version: 1.5.0-1
     source:
       test_pull_requests: true
       type: git
@@ -11885,7 +12470,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/sick_safetyscanners_base-release.git
-      version: 1.0.4-1
+      version: 1.0.5-1
     source:
       type: git
       url: https://github.com/SICKAG/sick_safetyscanners_base.git
@@ -11934,7 +12519,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/sick_scan_xd-release.git
-      version: 3.9.0-1
+      version: 3.10.0-1
     source:
       type: git
       url: https://github.com/SICKAG/sick_scan_xd.git
@@ -12093,6 +12678,7 @@ repositories:
       url: https://github.com/robosoft-ai/SMACC2-release.git
       version: 3.1.0-2
     source:
+      test_commits: false
       type: git
       url: https://github.com/robosoft-ai/SMACC2.git
       version: jazzy
@@ -12341,6 +12927,17 @@ repositories:
       url: https://github.com/ros-industrial/stomp.git
       version: main
     status: maintained
+  styri:
+    doc:
+      type: git
+      url: https://github.com/styri-dev/styri.git
+      version: main
+    source:
+      test_commits: false
+      type: git
+      url: https://github.com/styri-dev/styri.git
+      version: main
+    status: developed
   swri_console:
     doc:
       type: git
@@ -12480,7 +13077,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/tecgihan/tecgihan_driver-release.git
-      version: 0.3.0-2
+      version: 0.3.1-1
     source:
       test_pull_requests: true
       type: git
@@ -12502,7 +13099,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/teleop_tools-release.git
-      version: 2.0.0-1
+      version: 2.1.0-1
     source:
       type: git
       url: https://github.com/ros-teleop/teleop_tools.git
@@ -12830,7 +13427,6 @@ repositories:
       - tobas_nlp
       - tobas_node
       - tobas_nonplanar_multi_controller
-      - tobas_object_avoidance
       - tobas_parameter_tuning
       - tobas_path_tools
       - tobas_planar_multi_controller
@@ -12894,7 +13490,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/tobas-release.git
-      version: 2.16.1-1
+      version: 2.16.10-2
     source:
       type: git
       url: https://github.com/TobasFlightControl/tobas.git
@@ -12908,11 +13504,12 @@ repositories:
     release:
       packages:
       - cm_topic_hardware_component
+      - joint_command_topic_hardware_interface
       - joint_state_topic_hardware_interface
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/topic_based_hardware-release.git
-      version: 1.1.0-1
+      version: 1.2.0-1
     source:
       type: git
       url: https://github.com/ros-controls/topic_based_hardware_interfaces.git
@@ -12932,6 +13529,7 @@ repositories:
       url: https://github.com/ros2-gbp/topic_tools-release.git
       version: 1.3.4-1
     source:
+      test_pull_requests: true
       type: git
       url: https://github.com/ros-tooling/topic_tools.git
       version: jazzy
@@ -12945,7 +13543,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/toppra-release.git
-      version: 0.6.10-1
+      version: 0.6.11-1
     source:
       type: git
       url: https://github.com/hungpham2511/toppra.git
@@ -13130,7 +13728,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/turtlebot3-release.git
-      version: 2.3.6-1
+      version: 2.3.7-1
     source:
       type: git
       url: https://github.com/ROBOTIS-GIT/turtlebot3.git
@@ -13555,7 +14153,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/unbag-release.git
-      version: 1.3.1-1
+      version: 1.3.2-1
     source:
       type: git
       url: https://github.com/ika-rwth-aachen/ros2_unbag.git
@@ -13588,6 +14186,14 @@ repositories:
       url: https://github.com/ros2/unique_identifier_msgs.git
       version: jazzy
     status: maintained
+  unitree_sdk2:
+    source:
+      test_commits: false
+      test_pull_requests: false
+      type: git
+      url: https://github.com/unitreerobotics/unitree_sdk2.git
+      version: main
+    status: maintained
   ur_client_library:
     doc:
       type: git
@@ -13597,7 +14203,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/Universal_Robots_Client_Library-release.git
-      version: 2.15.2-1
+      version: 2.18.0-1
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_Client_Library.git
@@ -13612,7 +14218,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ur_description-release.git
-      version: 3.5.1-1
+      version: 3.6.1-1
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_ROS2_Description.git
@@ -13627,7 +14233,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ur_msgs-release.git
-      version: 2.6.0-1
+      version: 2.7.0-1
     source:
       type: git
       url: https://github.com/ros-industrial/ur_msgs.git
@@ -13649,7 +14255,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/Universal_Robots_ROS2_Driver-release.git
-      version: 3.9.0-1
+      version: 3.11.0-1
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver.git
@@ -13664,7 +14270,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/ur_simulation_gz-release.git
-      version: 2.5.0-1
+      version: 2.6.0-1
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation.git
@@ -14068,7 +14674,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/vrpn-release.git
-      version: 7.35.0-18
+      version: 7.36.0-1
     source:
       test_commits: false
       test_pull_requests: false
@@ -14085,7 +14691,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/vrpn_mocap-release.git
-      version: 1.1.0-4
+      version: 1.2.0-1
     source:
       type: git
       url: https://github.com/alvinsunyixiao/vrpn_mocap.git
@@ -14126,6 +14732,22 @@ repositories:
       type: git
       url: https://github.com/WATonomous/wato_monorepo.git
       version: main
+    status: developed
+  web_tf_editor:
+    doc:
+      type: git
+      url: https://github.com/farshad-heravi/web_tf_editor.git
+      version: jazzy
+    release:
+      tags:
+        release: release/jazzy/{package}/{version}
+      url: https://github.com/farshad-heravi/web_tf_editor-release.git
+      version: 0.2.0-1
+    source:
+      test_pull_requests: true
+      type: git
+      url: https://github.com/farshad-heravi/web_tf_editor.git
+      version: jazzy
     status: developed
   web_video_server:
     doc:
@@ -14197,7 +14819,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/wirestead-release.git
-      version: 0.9.6-1
+      version: 0.10.2-1
     source:
       type: git
       url: https://github.com/wirestead/wirestead.git
@@ -14218,7 +14840,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/xacro-release.git
-      version: 2.1.1-1
+      version: 2.1.2-1
     source:
       type: git
       url: https://github.com/ros/xacro.git
@@ -14228,16 +14850,16 @@ repositories:
     doc:
       type: git
       url: https://github.com/fmrico/yaets.git
-      version: jazzy-devel
+      version: jazzy
     release:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/fmrico/yaets-release.git
-      version: 1.0.4-1
+      version: 1.2.0-1
     source:
       type: git
       url: https://github.com/fmrico/yaets.git
-      version: jazzy-devel
+      version: jazzy
     status: developed
   yaml_cpp_vendor:
     release:
@@ -14271,7 +14893,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/yasmin-release.git
-      version: 6.1.2-1
+      version: 6.1.4-1
     source:
       type: git
       url: https://github.com/uleroboticsgroup/yasmin.git
@@ -14306,7 +14928,7 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/zed-ros2-description-release.git
-      version: 0.1.5-1
+      version: 0.2.0-1
     source:
       type: git
       url: https://github.com/stereolabs/zed-ros2-description.git
@@ -14323,11 +14945,11 @@ repositories:
       tags:
         release: release/jazzy/{package}/{version}
       url: https://github.com/ros2-gbp/zed-ros2-interfaces-release.git
-      version: 5.3.0-1
+      version: 5.6.0-1
     source:
       type: git
       url: https://github.com/stereolabs/zed-ros2-interfaces.git
-      version: jazzy
+      version: master
     status: maintained
   zenoh_bridge_dds:
     doc:
